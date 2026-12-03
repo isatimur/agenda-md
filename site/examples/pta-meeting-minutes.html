@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>October PTA meeting · Minutes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap">
+<style>
+@page{size:215.9mm 279.4mm;margin:15mm 16mm 15mm 16mm}
+:root{--pw:215.9mm;--ph:279.4mm;--mt:15mm;--mr:16mm;--mb:15mm;--ml:16mm;--cw:183.9mm;--page-bg:#ffffff}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcdcd8;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.doc{position:relative;flex:none;width:var(--pw);min-height:var(--ph);padding:var(--mt) var(--mr) var(--mb) var(--ml);
+  font-size:10pt;line-height:1.45;overflow-wrap:anywhere;background:var(--paper,#fff);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.16)}
+.doc-in{display:block;zoom:var(--scale,1);width:calc(var(--cw) / var(--scale,1))}
+.doc ul,.doc ol{list-style:none}
+.doc a{color:inherit}
+.doc .z{display:none}
+.hd{break-inside:avoid}
+.meta>div{break-inside:avoid}
+.meta dd .block{display:block}
+.people,.grp ul{display:flex;flex-wrap:wrap}
+.items{counter-reset:none}
+.item{display:grid;grid-template-columns:var(--when-w,4.6em) minmax(0,1fr);column-gap:var(--gap,1.1em);break-inside:avoid}
+.item .line{display:flex;align-items:baseline;gap:.55em}
+.item .tags{display:flex;flex-wrap:wrap;align-items:center}
+.item .notes p+p,.item .notes p+ul,.item .notes ul+p{margin-top:.4em}
+.item .notes li{position:relative;padding-inline-start:1em}
+.item .notes li::before{content:"–";position:absolute;inset-inline-start:0}
+.reads li{break-inside:avoid}
+.reads .url{overflow-wrap:anywhere}
+.out p+p{margin-top:.35em}
+.acts{width:100%;border-collapse:collapse}
+.acts th{text-align:start}
+.acts tr{break-inside:avoid}
+.acts td,.acts th{vertical-align:top}
+.sec{break-after:avoid}
+.runtime{display:flex;flex-wrap:wrap}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html{background:var(--page-bg,#fff)}
+  html,body{width:auto;height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .doc{box-shadow:none;width:auto;min-height:0;padding:0;background:none}
+}
+
+.theme-pta{--paper:#ffffff;--when-w:5em;--gap:1em;color:#1c2646;font-family:"Nunito","Avenir Next","Segoe UI",Arial,"Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",sans-serif;line-height:1.45}
+.theme-pta .hd::before{content:"";display:block;height:3.2mm;border-radius:99mm;background:linear-gradient(90deg,#1c6fdc 0 25%,#ffc933 25% 50%,#ff6b5b 50% 75%,#22b07a 75% 100%);margin-bottom:6mm}
+.theme-pta .kind{display:inline-block;background:#ffc933;color:#1c2646;font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:.95em;padding:.8mm 4mm;border-radius:99mm;transform:rotate(-2deg);transform-origin:left center}
+.theme-pta .org{font-family:"Fredoka","Nunito",sans-serif;font-weight:500;font-size:1.05em;color:#1c6fdc;margin-bottom:2mm}
+.theme-pta .ttl{font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:2.4em;line-height:1.04;color:#1c2646;margin-top:2mm;text-wrap:balance}
+.theme-pta .purpose{margin-top:2.5mm;color:#37405e;max-width:38em}
+.theme-pta .meta{display:flex;flex-wrap:wrap;gap:2.5mm;margin-top:4mm}
+.theme-pta .meta>div{background:#eaf3ff;border-radius:3.5mm;padding:2.6mm 4mm;flex:1 1 auto}
+.theme-pta .meta dt{font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:.74em;letter-spacing:.06em;text-transform:uppercase;color:#ff6b5b;margin-bottom:.4mm}
+.theme-pta .meta dd{font-weight:700}
+.theme-pta .date{display:block}
+.theme-pta .time{font-variant-numeric:tabular-nums}
+.theme-pta .tz{font-size:.84em;font-weight:600;color:#59627d}
+.theme-pta .people-s{margin-top:3.5mm}
+.theme-pta .gh{font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:.76em;letter-spacing:.06em;text-transform:uppercase;color:#ff6b5b;margin-bottom:1.6mm}
+.theme-pta .grp+.grp{margin-top:2.5mm}
+.theme-pta .people{gap:1.4mm}
+.theme-pta .people li{border:.35mm dashed #9fbfee;border-radius:99mm;padding:.9mm 3.2mm;font-size:.86em}
+.theme-pta .pn{font-weight:800}
+.theme-pta .pr{color:#59627d}
+.theme-pta .sec{margin-top:4mm;font-family:"Fredoka","Nunito",sans-serif;font-size:1.4em;font-weight:600;color:#1c6fdc}
+.theme-pta .items{margin-top:2mm}
+.theme-pta .item{margin-top:1.4mm;padding:1.7mm 4mm;border:.4mm dashed #b3cdf2;border-radius:4mm;align-items:start}
+.theme-pta .when .t{display:block;font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:1.08em;color:#1c6fdc;font-variant-numeric:tabular-nums;white-space:nowrap}
+.theme-pta .when .d{display:block;font-size:.8em;font-weight:600;color:#59627d}
+.theme-pta .line{align-items:center;gap:.6em}
+.theme-pta .no{display:inline-grid;place-items:center;flex:none;width:1.95em;height:1.95em;border-radius:50%;background:#1c6fdc;color:#fff;font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:.86em;line-height:1}
+.theme-pta .type-decide .no{background:#ff6b5b}
+.theme-pta .type-inform .no{background:#22b07a}
+.theme-pta .it{font-family:"Fredoka","Nunito","Noto Sans Arabic",sans-serif;font-size:1.25em;font-weight:600;line-height:1.12}
+.theme-pta .tags{gap:1mm 2.6mm;margin-top:1.6mm;font-size:.78em}
+.theme-pta .type{font-weight:800;font-size:.86em;padding:.7mm 2.6mm;border-radius:99mm;background:#dbe9ff;color:#1654ad}
+.theme-pta .type-decide .type{background:#ffe0db;color:#b3382a}
+.theme-pta .type-inform .type{background:#d4f3e4;color:#12704a}
+.theme-pta .owner{color:#59627d;font-weight:600}
+.theme-pta .owner b{color:#1c2646;font-weight:800}
+.theme-pta .res{font-weight:800;color:#b3382a}
+.theme-pta .notes{margin-top:1.8mm;font-size:.92em;color:#37405e}
+.theme-pta .reads{margin-top:1.6mm;font-size:.82em}
+.theme-pta .rl{font-family:"Fredoka","Nunito",sans-serif;font-weight:600;color:#22b07a}
+.theme-pta .reads a{color:#1c6fdc;font-weight:800}
+.theme-pta .url{color:#59627d}
+.theme-pta .out{margin-top:2.4mm;padding:2.6mm 3.4mm;background:#eaf3ff;border-radius:2.6mm;font-size:.92em}
+.theme-pta .decision{font-weight:800}
+.theme-pta .dl{font-family:"Fredoka","Nunito",sans-serif;font-weight:600;color:#ff6b5b;margin-inline-end:1mm}
+.theme-pta .vote{color:#59627d;font-size:.88em;font-weight:600}
+.theme-pta .inline-acts{margin-top:1.8mm;font-size:.9em}
+.theme-pta .al{font-family:"Fredoka","Nunito",sans-serif;font-weight:600;color:#22b07a;margin-inline-end:1mm}
+.theme-pta .ao{color:#59627d;font-weight:600}
+.theme-pta .runtime{gap:1mm 5mm;margin-top:4mm;padding:2.4mm 4.4mm;background:#fff3cc;border-radius:99mm;font-family:"Fredoka","Nunito",sans-serif;font-weight:500;font-size:.88em}
+.theme-pta .runtime.over{background:#ffe0db}
+.theme-pta .acts{margin-top:3mm;font-size:.92em}
+.theme-pta .acts th{background:#1c6fdc;color:#fff;font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:.76em;letter-spacing:.05em;text-transform:uppercase;padding:2mm 2.4mm}
+.theme-pta .acts td{padding:2.2mm 2.4mm;border-bottom:.35mm dashed #b3cdf2}
+.theme-pta .c-no{width:9mm;font-family:"Fredoka","Nunito",sans-serif;font-weight:600;color:#ff6b5b}
+.theme-pta .c-task{font-weight:700}
+.theme-pta .c-own{width:32mm}
+.theme-pta .c-due{width:26mm;font-variant-numeric:tabular-nums;font-weight:600}
+.theme-pta .ref{display:block;font-size:.8em;font-weight:600;color:#59627d}
+.theme-pta .none{margin-top:2mm;color:#59627d}
+.theme-pta .ft{display:flex;flex-wrap:wrap;gap:1.5mm 8mm;margin-top:7mm;padding:3.4mm 4.4mm;background:#eaf3ff;border-radius:3.6mm;font-size:.86em}
+.theme-pta .ft i{font-style:normal;font-family:"Fredoka","Nunito",sans-serif;font-weight:600;color:#ff6b5b;margin-inline-end:1.5mm}
+
+</style>
+</head>
+<body>
+<article class="doc theme-pta mode-minutes" lang="en" data-mode="minutes">
+<div class="doc-in">
+<header class="hd">
+<p class="org" dir="auto">Maple Lane Elementary PTA</p><p class="kind">Minutes</p>
+<h1 class="ttl" dir="auto">October PTA meeting</h1>
+<p class="purpose" dir="auto">Plan the Fall Festival and vote on new shelves for the reading corner. Everyone is welcome. Children can play in the gym.</p><dl class="meta"><div class="m-when"><dt>When</dt><dd><span class="date">Tuesday, 5 October 2027</span> <span class="time">7:00 PM to 8:15 PM</span> <span class="tz">CDT · America/Chicago</span></dd></div><div class="m-where"><dt>Where</dt><dd dir="auto">School library</dd></div><div class="m-join"><dt>Join</dt><dd><a href="https://meet.example.com/maple-lane-pta">meet.example.com/maple-lane-pta</a></dd></div></dl>
+</header>
+<section class="people-s"><h2 class="sec">Attendees</h2><div class="grp grp-present"><h3 class="gh">Present</h3><ul class="people"><li><b class="pn" dir="auto">Dana Whitfield</b> <span class="pr" dir="auto">President</span></li><li><b class="pn" dir="auto">Marcus Bell</b> <span class="pr" dir="auto">Treasurer</span></li><li><b class="pn" dir="auto">Lucía Fernández</b> <span class="pr" dir="auto">Secretary</span></li><li><b class="pn" dir="auto">Ruth Teague</b> <span class="pr" dir="auto">Principal</span></li><li><b class="pn" dir="auto">Kenji Aoki</b> <span class="pr" dir="auto">Festival chair</span></li><li><b class="pn" dir="auto">Tamsin Reilly</b> <span class="pr" dir="auto">Volunteers</span></li></ul></div></section>
+<section class="items-s"><ol class="items">
+<li class="item type-inform">
+<div class="when"><span class="t">7:00 PM</span><span class="d">5 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>1</span><h3 class="it" dir="auto">Welcome and sign-in</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Dana Whitfield</b></span></p></div>
+</li>
+<li class="item type-inform">
+<div class="when"><span class="t">7:05 PM</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>2</span><h3 class="it" dir="auto">News from the principal</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Ruth Teague</b></span></p><div class="out"><div class="outcome" dir="auto"><p dir="auto">Parent conferences are in November. The new crossing guard starts Monday.</p></div></div></div>
+</li>
+<li class="item type-inform">
+<div class="when"><span class="t">7:15 PM</span><span class="d">5 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>3</span><h3 class="it" dir="auto">Treasurer&#39;s report</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Marcus Bell</b></span></p><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/maple-lane/september-statement" dir="auto">September statement</a> <span class="url">example.com/maple-lane/september-statement</span></li></ul></div>
+</li>
+<li class="item type-discuss">
+<div class="when"><span class="t">7:20 PM</span><span class="d">20 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>4</span><h3 class="it" dir="auto">Fall Festival plan</h3></div>
+<p class="tags"><span class="type">Discuss</span><span class="owner">Lead: <b dir="auto">Kenji Aoki</b></span></p><div class="notes" dir="auto"><p dir="auto">Date, games, food and how many helpers we need.</p></div><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/maple-lane/fall-festival" dir="auto">Festival plan draft</a> <span class="url">example.com/maple-lane/fall-festival</span></li></ul><div class="out"><div class="outcome" dir="auto"><p dir="auto">The festival runs on the last Saturday of the month. We need six more helpers for the food table.</p></div><ul class="inline-acts"><li><span class="al">Action 1</span> <span dir="auto">Post the festival helper sign-up sheet</span> <span class="ao" dir="auto">Tamsin Reilly, 8 Oct 2027</span></li></ul></div></div>
+</li>
+<li class="item type-discuss">
+<div class="when"><span class="t">7:40 PM</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>5</span><h3 class="it" dir="auto">Book fair volunteers</h3></div>
+<p class="tags"><span class="type">Discuss</span><span class="owner">Lead: <b dir="auto">Tamsin Reilly</b></span></p><div class="out"><div class="outcome" dir="auto"><p dir="auto">Eight parents signed up for the week. Two shifts still need cover.</p></div><ul class="inline-acts"><li><span class="al">Action 2</span> <span dir="auto">Ask the room parents to fill the two open book fair shifts</span> <span class="ao" dir="auto">Lucía Fernández, 15 Oct 2027</span></li></ul></div></div>
+</li>
+<li class="item type-decide">
+<div class="when"><span class="t">7:50 PM</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>6</span><h3 class="it" dir="auto">Vote: shelves for the reading corner</h3></div>
+<p class="tags"><span class="type">Decide</span><span class="owner">Lead: <b dir="auto">Dana Whitfield</b></span></p><div class="notes" dir="auto"><p dir="auto">The library has a quote for low shelves that children can reach.</p></div><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/maple-lane/shelf-quote" dir="auto">Shelf quote</a> <span class="url">example.com/maple-lane/shelf-quote</span></li></ul><div class="out"><p class="decision" dir="auto"><b class="dl">Decision</b> The PTA will pay for new shelves in the reading corner.</p><p class="vote" dir="auto">Vote: Yes 18, no 1</p><ul class="inline-acts"><li><span class="al">Action 3</span> <span dir="auto">Place the shelf order with the library</span> <span class="ao" dir="auto">Marcus Bell, 12 Oct 2027</span></li></ul></div></div>
+</li>
+<li class="item type-discuss">
+<div class="when"><span class="t">8:00 PM</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>7</span><h3 class="it" dir="auto">Open floor and close</h3></div>
+<p class="tags"><span class="type">Discuss</span><span class="owner">Lead: <b dir="auto">Dana Whitfield</b></span></p></div>
+</li>
+</ol></section>
+<section class="acts-s"><h2 class="sec">Action items</h2><table class="acts"><thead><tr><th class="c-no">#</th><th class="c-task">Action</th><th class="c-own">Owner</th><th class="c-due">Due</th></tr></thead><tbody><tr><td class="c-no">1</td><td class="c-task" dir="auto">Post the festival helper sign-up sheet <span class="ref">Item 4</span></td><td class="c-own" dir="auto">Tamsin Reilly</td><td class="c-due">8 Oct 2027</td></tr><tr><td class="c-no">2</td><td class="c-task" dir="auto">Ask the room parents to fill the two open book fair shifts <span class="ref">Item 5</span></td><td class="c-own" dir="auto">Lucía Fernández</td><td class="c-due">15 Oct 2027</td></tr><tr><td class="c-no">3</td><td class="c-task" dir="auto">Place the shelf order with the library <span class="ref">Item 6</span></td><td class="c-own" dir="auto">Marcus Bell</td><td class="c-due">12 Oct 2027</td></tr></tbody></table></section>
+<footer class="ft"><span><i>Minutes by</i> <b dir="auto">Lucía Fernández</b></span><span><i>Meeting closed</i> <b>8:09 PM</b></span><span><i>Next meeting</i> <b dir="auto">Tuesday 2 November 2027, 7:00 PM, School library</b></span></footer>
+</div>
+</article>
+<script>(function(){function fit(){var root=document.documentElement,bad=0;var p=document.createElement('div');p.style.cssText='position:absolute;visibility:hidden;width:1px;height:100mm';document.body.appendChild(p);var mm=p.offsetHeight/100;document.body.removeChild(p);
+var cs=getComputedStyle(root);var ph=parseFloat(cs.getPropertyValue('--ph')),mt=parseFloat(cs.getPropertyValue('--mt')),mb=parseFloat(cs.getPropertyValue('--mb'));var pages=Number(root.getAttribute('data-pages'))||1;var room=(ph-mt-mb)*mm*pages*0.955;
+document.querySelectorAll('.doc').forEach(function(d){var inner=d.querySelector('.doc-in');var s=1;d.style.setProperty('--scale','1');var h=function(){return inner.getBoundingClientRect().height;};while(h()>room&&s>0.72){s=Math.round((s-0.02)*100)/100;d.style.setProperty('--scale',String(s));}d.setAttribute('data-scale',String(s));if(h()>room)bad++;});
+root.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

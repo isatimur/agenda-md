@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/agenda-md/main/schema/agenda-md.schema.json",
+  "title": "Orchard Street shopfront refresh: kickoff",
+  "org": "Fenwick & Reed Studio",
+  "date": "2027-04-07",
+  "start": "11:00",
+  "end": "12:15",
+  "timezone": "Europe/Amsterdam",
+  "location": "Studio, 14 Canal Row",
+  "link": "https://meet.example.com/orchard-street-kickoff",
+  "purpose": "Agree what we build, who decides, and how we keep each other posted.",
+  "attendees": [
+    { "name": "Ingrid Solheim", "role": "Project lead" },
+    { "name": "Mateus Oliveira", "role": "Client" },
+    { "name": "María José Ortega", "role": "Architect" },
+    { "name": "Søren Kjeldsen", "role": "Contractor" },
+    { "name": "田中 美咲", "role": "Signage" },
+    { "name": "Zoë Whitlock", "role": "Producer" }
+  ],
+  "theme": "studio",
+  "paper": "a4",
+  "items": [
+    {
+      "title": "Hello and goals",
+      "owner": "Ingrid Solheim",
+      "type": "inform",
+      "duration": 10,
+      "outcome": "The goal is a shopfront that works in the rain and reads from across the street."
+    },
+    {
+      "title": "Scope: what is in, what is out",
+      "owner": "Ingrid Solheim",
+      "type": "decide",
+      "duration": 20,
+      "notes": "Facade, awning, door and signage are in. The shop interior is out.",
+      "reads": [{ "title": "Scope brief", "url": "https://example.com/fenwick-reed/orchard-scope" }],
+      "decision": "Scope is the facade, awning, door and signage. The interior is a separate project.",
+      "actions": [{ "task": "Send the signed scope brief to the client", "owner": "Zoë Whitlock", "due": "2027-04-09" }]
+    },
+    {
+      "title": "Timeline and milestones",
+      "owner": "Zoë Whitlock",
+      "type": "discuss",
+      "duration": 15,
+      "reads": [{ "title": "Draft timeline", "url": "https://example.com/fenwick-reed/orchard-timeline" }],
+      "outcome": "The permit is the long pole. Signage can run in parallel."
+    },
+    {
+      "title": "Roles and who decides",
+      "owner": "Zoë Whitlock",
+      "type": "inform",
+      "duration": 10
+    },
+    {
+      "title": "Risks: permits, lead times, weather",
+      "owner": "Søren Kjeldsen",
+      "type": "discuss",
+      "duration": 10,
+      "outcome": "Glass has a long lead time. Søren will order samples this week.",
+      "actions": [{ "task": "Order glass samples and report the lead time", "owner": "Søren Kjeldsen", "due": "2027-04-14" }]
+    },
+    {
+      "title": "How we keep in touch",
+      "owner": "Zoë Whitlock",
+      "type": "decide",
+      "duration": 5,
+      "decision": "One shared channel, and a short written note every Friday."
+    },
+    {
+      "title": "Next steps",
+      "owner": "Ingrid Solheim",
+      "type": "inform",
+      "duration": 5
+    }
+  ],
+  "minutesBy": "Zoë Whitlock",
+  "closedAt": "12:12",
+  "nextMeeting": "Wednesday 21 April 2027, 11:00, Studio"
+}

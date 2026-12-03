@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/agenda-md/main/schema/agenda-md.schema.json",
+  "title": "Quarterly Board Meeting",
+  "org": "Harbourlight Housing Trust",
+  "date": "2027-03-18",
+  "start": "14:00",
+  "end": "16:00",
+  "timezone": "Europe/London",
+  "location": "Board room, 2 Quay Street",
+  "link": "https://meet.example.com/harbourlight-board",
+  "purpose": "Approve the budget, review the repairs backlog and appoint the auditor.",
+  "attendees": [
+    { "name": "Helena Ashworth", "role": "Chair" },
+    { "name": "Rafael Domingos", "role": "Chief executive" },
+    { "name": "Priya Raman", "role": "Treasurer" },
+    { "name": "Tobias Lindqvist", "role": "Secretary" },
+    { "name": "Amara Nwosu", "role": "Trustee" },
+    { "name": "Gideon Fairweather", "role": "Trustee", "status": "apologies" },
+    { "name": "Sofia Marchetti", "role": "Trustee" }
+  ],
+  "resolutions": true,
+  "resolutionPrefix": "HHT-27",
+  "clock": "24h",
+  "theme": "boardroom",
+  "paper": "a4",
+  "items": [
+    {
+      "title": "Welcome, apologies and declarations",
+      "owner": "Helena Ashworth",
+      "type": "inform",
+      "duration": 5,
+      "outcome": "Quorum confirmed. Gideon Fairweather sent apologies. No declarations of interest."
+    },
+    {
+      "title": "Minutes of 10 December and matters arising",
+      "owner": "Tobias Lindqvist",
+      "type": "decide",
+      "duration": 10,
+      "reads": [{ "title": "Minutes of 10 December", "url": "https://example.com/harbourlight/minutes-2026-12-10" }],
+      "outcome": "One correction to the date of the repairs visit.",
+      "decision": "The minutes of 10 December are approved as corrected.",
+      "moved": "Amara Nwosu",
+      "seconded": "Sofia Marchetti",
+      "vote": "For 6, against 0"
+    },
+    {
+      "title": "Finance report for the fourth quarter",
+      "owner": "Priya Raman",
+      "type": "discuss",
+      "duration": 20,
+      "notes": "Income and spend against budget, and the cash position at year end.",
+      "reads": [{ "title": "Q4 management accounts", "url": "https://example.com/harbourlight/q4-accounts" }],
+      "outcome": "The board noted the report. Priya will add a rolling twelve-month cash forecast to the next pack.",
+      "actions": [{ "task": "Add a rolling twelve-month cash forecast to the June pack", "owner": "Priya Raman", "due": "2027-06-04" }]
+    },
+    {
+      "title": "Approve the 2027-28 budget",
+      "owner": "Priya Raman",
+      "type": "decide",
+      "duration": 30,
+      "notes": "Rent income, the repairs reserve and the staffing plan.",
+      "reads": [{ "title": "Budget paper", "url": "https://example.com/harbourlight/budget-2027-28" }],
+      "outcome": "The board asked for the repairs reserve to be shown as its own line.",
+      "decision": "The 2027-28 budget is approved, with the repairs reserve shown as a separate line.",
+      "moved": "Priya Raman",
+      "seconded": "Amara Nwosu",
+      "vote": "For 5, against 0, abstain 1",
+      "actions": [{ "task": "Issue the revised budget with a separate repairs reserve line", "owner": "Priya Raman", "due": "2027-03-26" }]
+    },
+    {
+      "title": "Repairs backlog and the tenant survey",
+      "owner": "Rafael Domingos",
+      "type": "discuss",
+      "duration": 20,
+      "reads": [{ "title": "Repairs backlog report", "url": "https://example.com/harbourlight/repairs-backlog" }],
+      "outcome": "The backlog is falling. The board wants the survey results by ward before the next meeting.",
+      "actions": [{ "task": "Send the tenant survey results by ward", "owner": "Rafael Domingos", "due": "2027-05-28" }]
+    },
+    {
+      "title": "Risk register review",
+      "owner": "Sofia Marchetti",
+      "type": "inform",
+      "duration": 15,
+      "outcome": "No new risks. The supply-chain risk stays amber."
+    },
+    {
+      "title": "Appoint the external auditor",
+      "owner": "Helena Ashworth",
+      "type": "decide",
+      "duration": 10,
+      "notes": "The audit committee recommends one firm after a tender.",
+      "reads": [{ "title": "Audit committee recommendation", "url": "https://example.com/harbourlight/auditor-recommendation" }],
+      "decision": "Ellery & Moss LLP are appointed as external auditor for the year to 31 March 2028.",
+      "moved": "Helena Ashworth",
+      "seconded": "Tobias Lindqvist",
+      "vote": "For 6, against 0"
+    },
+    {
+      "title": "Any other business and close",
+      "owner": "Helena Ashworth",
+      "type": "inform",
+      "duration": 5,
+      "outcome": "No other business."
+    }
+  ],
+  "minutesBy": "Tobias Lindqvist",
+  "closedAt": "15:52",
+  "nextMeeting": "Thursday 17 June 2027, 14:00, Board room"
+}

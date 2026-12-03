@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/agenda-md/main/schema/agenda-md.schema.json",
+  "title": "October PTA meeting",
+  "org": "Maple Lane Elementary PTA",
+  "date": "2027-10-05",
+  "start": "19:00",
+  "end": "20:15",
+  "timezone": "America/Chicago",
+  "location": "School library",
+  "link": "https://meet.example.com/maple-lane-pta",
+  "purpose": "Plan the Fall Festival and vote on new shelves for the reading corner. Everyone is welcome. Children can play in the gym.",
+  "attendees": [
+    { "name": "Dana Whitfield", "role": "President" },
+    { "name": "Marcus Bell", "role": "Treasurer" },
+    { "name": "Lucía Fernández", "role": "Secretary" },
+    { "name": "Ruth Teague", "role": "Principal" },
+    { "name": "Kenji Aoki", "role": "Festival chair" },
+    { "name": "Tamsin Reilly", "role": "Volunteers" }
+  ],
+  "clock": "12h",
+  "theme": "pta",
+  "paper": "letter",
+  "items": [
+    {
+      "title": "Welcome and sign-in",
+      "owner": "Dana Whitfield",
+      "type": "inform",
+      "duration": 5
+    },
+    {
+      "title": "News from the principal",
+      "owner": "Ruth Teague",
+      "type": "inform",
+      "duration": 10,
+      "outcome": "Parent conferences are in November. The new crossing guard starts Monday."
+    },
+    {
+      "title": "Treasurer's report",
+      "owner": "Marcus Bell",
+      "type": "inform",
+      "duration": 5,
+      "reads": [{ "title": "September statement", "url": "https://example.com/maple-lane/september-statement" }]
+    },
+    {
+      "title": "Fall Festival plan",
+      "owner": "Kenji Aoki",
+      "type": "discuss",
+      "duration": 20,
+      "notes": "Date, games, food and how many helpers we need.",
+      "reads": [{ "title": "Festival plan draft", "url": "https://example.com/maple-lane/fall-festival" }],
+      "outcome": "The festival runs on the last Saturday of the month. We need six more helpers for the food table.",
+      "actions": [{ "task": "Post the festival helper sign-up sheet", "owner": "Tamsin Reilly", "due": "2027-10-08" }]
+    },
+    {
+      "title": "Book fair volunteers",
+      "owner": "Tamsin Reilly",
+      "type": "discuss",
+      "duration": 10,
+      "outcome": "Eight parents signed up for the week. Two shifts still need cover.",
+      "actions": [{ "task": "Ask the room parents to fill the two open book fair shifts", "owner": "Lucía Fernández", "due": "2027-10-15" }]
+    },
+    {
+      "title": "Vote: shelves for the reading corner",
+      "owner": "Dana Whitfield",
+      "type": "decide",
+      "duration": 10,
+      "notes": "The library has a quote for low shelves that children can reach.",
+      "reads": [{ "title": "Shelf quote", "url": "https://example.com/maple-lane/shelf-quote" }],
+      "decision": "The PTA will pay for new shelves in the reading corner.",
+      "vote": "Yes 18, no 1",
+      "actions": [{ "task": "Place the shelf order with the library", "owner": "Marcus Bell", "due": "2027-10-12" }]
+    },
+    {
+      "title": "Open floor and close",
+      "owner": "Dana Whitfield",
+      "type": "discuss",
+      "duration": 10
+    }
+  ],
+  "minutesBy": "Lucía Fernández",
+  "closedAt": "20:09",
+  "nextMeeting": "Tuesday 2 November 2027, 7:00 PM, School library"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "agenda-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn a short JSON file into a meeting agenda people follow, and minutes after. Install via /plugin marketplace add isatimur/agenda-md or npx skills add isatimur/agenda-md.",
+  "plugins": [
+    {
+      "name": "agenda-md",
+      "source": "./",
+      "description": "agenda-md skill: meeting plan → JSON → validate → theme previews → agenda, minutes, email text and .ics.",
+      "homepage": "https://isatimur.github.io/agenda-md/",
+      "license": "MIT",
+      "keywords": ["agenda", "meetings", "minutes", "pdf", "agent-skill"]
+    }
+  ]
+}

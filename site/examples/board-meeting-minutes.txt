@@ -1,0 +1,96 @@
+MINUTES: Quarterly Board Meeting
+Harbourlight Housing Trust
+
+  When: Thursday, 18 March 2027, 14:00 to 16:00 GMT (Europe/London)
+  Where: Board room, 2 Quay Street
+  Join: https://meet.example.com/harbourlight-board
+  Purpose: Approve the budget, review the repairs backlog and appoint the
+  auditor.
+
+  Present: Helena Ashworth (Chair); Rafael Domingos (Chief executive); Priya
+  Raman (Treasurer); Tobias Lindqvist (Secretary); Amara Nwosu (Trustee);
+  Sofia Marchetti (Trustee)
+  Apologies: Gideon Fairweather (Trustee)
+
+14:00  1. Welcome, apologies and declarations
+          Inform · 5 min · Lead: Helena Ashworth
+          Quorum confirmed. Gideon Fairweather sent apologies. No
+          declarations of interest.
+
+14:05  2. Minutes of 10 December and matters arising
+          Decide · 10 min · Lead: Tobias Lindqvist · Resolution HHT-27-01
+          Pre-read: Minutes of 10 December -
+            https://example.com/harbourlight/minutes-2026-12-10
+          One correction to the date of the repairs visit.
+          Decision HHT-27-01: The minutes of 10 December are approved as
+            corrected.
+          Moved: Amara Nwosu · Seconded: Sofia Marchetti · Vote: For 6,
+          against 0
+
+14:15  3. Finance report for the fourth quarter
+          Discuss · 20 min · Lead: Priya Raman
+          Income and spend against budget, and the cash position at year
+          end.
+          Pre-read: Q4 management accounts -
+            https://example.com/harbourlight/q4-accounts
+          The board noted the report. Priya will add a rolling twelve-month
+          cash forecast to the next pack.
+          Action 1: Add a rolling twelve-month cash forecast to the June
+            pack (Priya Raman, Due 4 Jun 2027)
+
+14:35  4. Approve the 2027-28 budget
+          Decide · 30 min · Lead: Priya Raman · Resolution HHT-27-02
+          Rent income, the repairs reserve and the staffing plan.
+          Pre-read: Budget paper -
+            https://example.com/harbourlight/budget-2027-28
+          The board asked for the repairs reserve to be shown as its own
+          line.
+          Decision HHT-27-02: The 2027-28 budget is approved, with the
+            repairs reserve shown as a separate line.
+          Moved: Priya Raman · Seconded: Amara Nwosu · Vote: For 5, against
+          0, abstain 1
+          Action 2: Issue the revised budget with a separate repairs reserve
+            line (Priya Raman, Due 26 Mar 2027)
+
+15:05  5. Repairs backlog and the tenant survey
+          Discuss · 20 min · Lead: Rafael Domingos
+          Pre-read: Repairs backlog report -
+            https://example.com/harbourlight/repairs-backlog
+          The backlog is falling. The board wants the survey results by ward
+          before the next meeting.
+          Action 3: Send the tenant survey results by ward (Rafael Domingos,
+            Due 28 May 2027)
+
+15:25  6. Risk register review
+          Inform · 15 min · Lead: Sofia Marchetti
+          No new risks. The supply-chain risk stays amber.
+
+15:40  7. Appoint the external auditor
+          Decide · 10 min · Lead: Helena Ashworth · Resolution HHT-27-03
+          The audit committee recommends one firm after a tender.
+          Pre-read: Audit committee recommendation -
+            https://example.com/harbourlight/auditor-recommendation
+          Decision HHT-27-03: Ellery & Moss LLP are appointed as external
+            auditor for the year to 31 March 2028.
+          Moved: Helena Ashworth · Seconded: Tobias Lindqvist · Vote: For 6,
+          against 0
+
+15:50  8. Any other business and close
+          Inform · 5 min · Lead: Helena Ashworth
+          No other business.
+
+Planned: 14:00 to 15:55 · 115 min · 8 items
+
+ACTION ITEMS
+#    Action                              Owner             Due
+---------------------------------------------------------------------
+1    Add a rolling twelve-month cash     Priya Raman       4 Jun 2027
+     forecast to the June pack
+2    Issue the revised budget with a     Priya Raman       26 Mar 2027
+     separate repairs reserve line
+3    Send the tenant survey results by   Rafael Domingos   28 May 2027
+     ward
+
+  Minutes by: Tobias Lindqvist
+  Meeting closed: 15:52
+  Next meeting: Thursday 17 June 2027, 14:00, Board room

@@ -1,0 +1,72 @@
+MINUTES: October PTA meeting
+Maple Lane Elementary PTA
+
+  When: Tuesday, 5 October 2027, 7:00 PM to 8:15 PM CDT (America/Chicago)
+  Where: School library
+  Join: https://meet.example.com/maple-lane-pta
+  Purpose: Plan the Fall Festival and vote on new shelves for the reading
+  corner. Everyone is welcome. Children can play in the gym.
+
+  Present: Dana Whitfield (President); Marcus Bell (Treasurer); Lucía
+  Fernández (Secretary); Ruth Teague (Principal); Kenji Aoki (Festival
+  chair); Tamsin Reilly (Volunteers)
+
+7:00 PM  1. Welcome and sign-in
+            Inform · 5 min · Lead: Dana Whitfield
+
+7:05 PM  2. News from the principal
+            Inform · 10 min · Lead: Ruth Teague
+            Parent conferences are in November. The new crossing guard
+            starts Monday.
+
+7:15 PM  3. Treasurer's report
+            Inform · 5 min · Lead: Marcus Bell
+            Pre-read: September statement -
+              https://example.com/maple-lane/september-statement
+
+7:20 PM  4. Fall Festival plan
+            Discuss · 20 min · Lead: Kenji Aoki
+            Date, games, food and how many helpers we need.
+            Pre-read: Festival plan draft -
+              https://example.com/maple-lane/fall-festival
+            The festival runs on the last Saturday of the month. We need six
+            more helpers for the food table.
+            Action 1: Post the festival helper sign-up sheet (Tamsin Reilly,
+              Due 8 Oct 2027)
+
+7:40 PM  5. Book fair volunteers
+            Discuss · 10 min · Lead: Tamsin Reilly
+            Eight parents signed up for the week. Two shifts still need
+            cover.
+            Action 2: Ask the room parents to fill the two open book fair
+              shifts (Lucía Fernández, Due 15 Oct 2027)
+
+7:50 PM  6. Vote: shelves for the reading corner
+            Decide · 10 min · Lead: Dana Whitfield
+            The library has a quote for low shelves that children can reach.
+            Pre-read: Shelf quote -
+              https://example.com/maple-lane/shelf-quote
+            Decision: The PTA will pay for new shelves in the reading
+              corner.
+            Vote: Yes 18, no 1
+            Action 3: Place the shelf order with the library (Marcus Bell,
+              Due 12 Oct 2027)
+
+8:00 PM  7. Open floor and close
+            Discuss · 10 min · Lead: Dana Whitfield
+
+Planned: 7:00 PM to 8:10 PM · 70 min · 7 items
+
+ACTION ITEMS
+#    Action                              Owner             Due
+---------------------------------------------------------------------
+1    Post the festival helper sign-up    Tamsin Reilly     8 Oct 2027
+     sheet
+2    Ask the room parents to fill the    Lucía Fernández   15 Oct 2027
+     two open book fair shifts
+3    Place the shelf order with the      Marcus Bell       12 Oct 2027
+     library
+
+  Minutes by: Lucía Fernández
+  Meeting closed: 8:09 PM
+  Next meeting: Tuesday 2 November 2027, 7:00 PM, School library

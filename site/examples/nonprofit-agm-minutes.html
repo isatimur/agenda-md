@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annual General Meeting · Minutes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:15mm 16mm 15mm 16mm}
+:root{--pw:210mm;--ph:297mm;--mt:15mm;--mr:16mm;--mb:15mm;--ml:16mm;--cw:178.0mm;--page-bg:#ffffff}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcdcd8;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.doc{position:relative;flex:none;width:var(--pw);min-height:var(--ph);padding:var(--mt) var(--mr) var(--mb) var(--ml);
+  font-size:10pt;line-height:1.45;overflow-wrap:anywhere;background:var(--paper,#fff);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.16)}
+.doc-in{display:block;zoom:var(--scale,1);width:calc(var(--cw) / var(--scale,1))}
+.doc ul,.doc ol{list-style:none}
+.doc a{color:inherit}
+.doc .z{display:none}
+.hd{break-inside:avoid}
+.meta>div{break-inside:avoid}
+.meta dd .block{display:block}
+.people,.grp ul{display:flex;flex-wrap:wrap}
+.items{counter-reset:none}
+.item{display:grid;grid-template-columns:var(--when-w,4.6em) minmax(0,1fr);column-gap:var(--gap,1.1em);break-inside:avoid}
+.item .line{display:flex;align-items:baseline;gap:.55em}
+.item .tags{display:flex;flex-wrap:wrap;align-items:center}
+.item .notes p+p,.item .notes p+ul,.item .notes ul+p{margin-top:.4em}
+.item .notes li{position:relative;padding-inline-start:1em}
+.item .notes li::before{content:"–";position:absolute;inset-inline-start:0}
+.reads li{break-inside:avoid}
+.reads .url{overflow-wrap:anywhere}
+.out p+p{margin-top:.35em}
+.acts{width:100%;border-collapse:collapse}
+.acts th{text-align:start}
+.acts tr{break-inside:avoid}
+.acts td,.acts th{vertical-align:top}
+.sec{break-after:avoid}
+.runtime{display:flex;flex-wrap:wrap}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html{background:var(--page-bg,#fff)}
+  html,body{width:auto;height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .doc{box-shadow:none;width:auto;min-height:0;padding:0;background:none}
+}
+
+.theme-committee{--paper:#ffffff;--when-w:5em;--gap:1em;color:#1c2e30;font-family:"Nunito Sans","Avenir Next","Segoe UI",Arial,"Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",sans-serif;line-height:1.45}
+.theme-committee .hd{position:relative;overflow:hidden;background:#e8f1ec;border-radius:5mm;padding:5.5mm 8mm 5mm;background-image:radial-gradient(circle at 100% 0,#f2b134 0 15mm,transparent 15.3mm),radial-gradient(circle at calc(100% - 23mm) 8mm,#0d5c63 0 3.2mm,transparent 3.5mm)}
+.theme-committee .kind{display:inline-block;background:#f2b134;color:#1c2e30;font-weight:800;font-size:.7em;letter-spacing:.12em;text-transform:uppercase;padding:1.3mm 3.4mm;border-radius:99mm}
+.theme-committee .org{font-weight:700;font-size:.92em;color:#0d5c63;margin-bottom:1.5mm;padding-inline-end:24mm}
+.theme-committee .ttl{font-family:"Fraunces",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;font-weight:700;font-size:2.35em;line-height:1.06;color:#0a3f45;margin-top:3mm;padding-inline-end:12mm;text-wrap:balance}
+.theme-committee .purpose{margin-top:2.5mm;color:#2e4547;max-width:38em}
+.theme-committee .meta{display:flex;flex-wrap:wrap;gap:2.5mm 9mm;margin-top:5mm;padding-top:4mm;border-top:.3mm dashed #0d5c63}
+.theme-committee .meta dt{font-weight:800;font-size:.66em;letter-spacing:.12em;text-transform:uppercase;color:#0d5c63;margin-bottom:.6mm}
+.theme-committee .meta dd{font-weight:600}
+.theme-committee .date{display:block}
+.theme-committee .time{font-variant-numeric:tabular-nums}
+.theme-committee .tz{font-size:.84em;font-weight:400;color:#586b6c}
+.theme-committee .people-s{margin-top:3.5mm;padding:0 1mm}
+.theme-committee .gh{font-weight:800;font-size:.66em;letter-spacing:.12em;text-transform:uppercase;color:#0d5c63;margin-bottom:1.6mm}
+.theme-committee .grp+.grp{margin-top:2.5mm}
+.theme-committee .people{gap:1.4mm 1.6mm}
+.theme-committee .people li{border:.3mm solid #cfe0d6;border-radius:99mm;padding:.9mm 3.2mm;font-size:.86em}
+.theme-committee .pn{font-weight:700}
+.theme-committee .pr{color:#586b6c}
+.theme-committee .sec{margin-top:4mm;font-family:"Fraunces",Georgia,serif;font-size:1.3em;font-weight:700;color:#0a3f45}
+.theme-committee .items{margin-top:2mm}
+.theme-committee .item{margin-top:1.7mm;padding:2.1mm 4mm 2.3mm;border:.3mm solid #cfe0d6;border-radius:3.6mm;background:#fff;align-items:start}
+.theme-committee .type-decide{border-inline-start:1.6mm solid #f2b134}
+.theme-committee .when .t{display:block;font-weight:800;color:#0d5c63;font-variant-numeric:tabular-nums;white-space:nowrap}
+.theme-committee .when .d{display:block;font-size:.8em;color:#586b6c}
+.theme-committee .line{align-items:center;gap:.6em}
+.theme-committee .no{display:inline-grid;place-items:center;flex:none;width:1.9em;height:1.9em;border-radius:50%;background:#0d5c63;color:#fff;font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:.82em;line-height:1}
+.theme-committee .it{font-family:"Fraunces",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;font-size:1.2em;font-weight:600;line-height:1.15;color:#0a3f45}
+.theme-committee .tags{gap:1mm 2.6mm;margin-top:1.6mm;font-size:.78em}
+.theme-committee .type{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.84em;padding:.7mm 2.4mm;border-radius:99mm;background:#d9ebe7;color:#0a3f45}
+.theme-committee .type-decide .type{background:#f2b134;color:#1c2e30}
+.theme-committee .type-inform .type{background:#eceeee;color:#455}
+.theme-committee .owner{color:#586b6c}
+.theme-committee .owner b{color:#1c2e30}
+.theme-committee .res{font-weight:700;color:#0d5c63}
+.theme-committee .notes{margin-top:1.8mm;font-size:.92em;color:#34494b}
+.theme-committee .reads{margin-top:1.6mm;font-size:.82em}
+.theme-committee .rl{font-weight:800;font-size:.84em;letter-spacing:.08em;text-transform:uppercase;color:#0d5c63}
+.theme-committee .reads a{color:#0a3f45;font-weight:700}
+.theme-committee .url{color:#586b6c}
+.theme-committee .out{margin-top:2.4mm;padding:2.6mm 3.4mm;background:#e8f1ec;border-radius:2.4mm;font-size:.92em}
+.theme-committee .decision{font-weight:700;color:#0a3f45}
+.theme-committee .dl{font-weight:800;font-size:.76em;letter-spacing:.1em;text-transform:uppercase;color:#0d5c63;margin-inline-end:1mm}
+.theme-committee .vote{color:#586b6c;font-size:.88em}
+.theme-committee .inline-acts{margin-top:1.8mm;font-size:.9em}
+.theme-committee .al{font-weight:800;color:#0d5c63;margin-inline-end:1mm}
+.theme-committee .ao{color:#586b6c}
+.theme-committee .runtime{gap:1mm 5mm;margin-top:4mm;padding:2.4mm 4mm;background:#e8f1ec;border-radius:99mm;font-weight:700;font-size:.82em;color:#0a3f45}
+.theme-committee .runtime.over{background:#fde7c4}
+.theme-committee .acts{margin-top:3mm;font-size:.92em;border-radius:3mm}
+.theme-committee .acts th{background:#0d5c63;color:#fff;font-weight:800;font-size:.7em;letter-spacing:.1em;text-transform:uppercase;padding:2mm 2.4mm}
+.theme-committee .acts td{padding:2.2mm 2.4mm;border-bottom:.25mm solid #cfe0d6}
+.theme-committee .acts tbody tr:nth-child(even) td{background:#f5faf7}
+.theme-committee .c-no{width:9mm;font-weight:800;color:#0d5c63}
+.theme-committee .c-own{width:32mm}
+.theme-committee .c-due{width:26mm;font-variant-numeric:tabular-nums}
+.theme-committee .ref{display:block;font-size:.8em;color:#586b6c}
+.theme-committee .none{margin-top:2mm;color:#586b6c}
+.theme-committee .ft{display:flex;flex-wrap:wrap;gap:1.5mm 8mm;margin-top:7mm;padding:3.4mm 4.4mm;background:#e8f1ec;border-radius:3.6mm;font-size:.86em}
+.theme-committee .ft i{font-style:normal;font-weight:800;font-size:.78em;letter-spacing:.1em;text-transform:uppercase;color:#0d5c63;margin-inline-end:1.5mm}
+
+</style>
+</head>
+<body>
+<article class="doc theme-committee mode-minutes" lang="en" data-mode="minutes">
+<div class="doc-in">
+<header class="hd">
+<p class="org" dir="auto">Alderbank Community Pantry</p><p class="kind">Minutes</p>
+<h1 class="ttl" dir="auto">Annual General Meeting</h1>
+<p class="purpose" dir="auto">Report on the year, approve the accounts and elect trustees. Members vote. Tea is served at 09:30.</p><dl class="meta"><div class="m-when"><dt>When</dt><dd><span class="date">Saturday, 12 June 2027</span> <span class="time">10:00 to 12:00</span> <span class="tz">BST · Europe/London</span></dd></div><div class="m-where"><dt>Where</dt><dd dir="auto">Alderbank Church Hall, Mill Lane</dd></div><div class="m-join"><dt>Join</dt><dd><a href="https://meet.example.com/alderbank-agm">meet.example.com/alderbank-agm</a></dd></div></dl>
+</header>
+<section class="people-s"><h2 class="sec">Attendees</h2><div class="grp grp-present"><h3 class="gh">Present</h3><ul class="people"><li><b class="pn" dir="auto">Joy Mbeki-Carr</b> <span class="pr" dir="auto">Chair</span></li><li><b class="pn" dir="auto">Haruto Nakamura</b> <span class="pr" dir="auto">Treasurer</span></li><li><b class="pn" dir="auto">Beatriz Almeida</b> <span class="pr" dir="auto">Secretary</span></li><li><b class="pn" dir="auto">Oluwaseun Adeyemi</b> <span class="pr" dir="auto">Volunteer lead</span></li><li><b class="pn" dir="auto">Clive Pemberton</b> <span class="pr" dir="auto">Trustee</span></li></ul></div></section>
+<section class="items-s"><ol class="items">
+<li class="item type-inform">
+<div class="when"><span class="t">10:00</span><span class="d">5 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>1</span><h3 class="it" dir="auto">Welcome and quorum</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Joy Mbeki-Carr</b></span></p><div class="out"><div class="outcome" dir="auto"><p dir="auto">Twenty-six members were present or online. The meeting was quorate.</p></div></div></div>
+</li>
+<li class="item type-decide has-res">
+<div class="when"><span class="t">10:05</span><span class="d">5 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>2</span><h3 class="it" dir="auto">Minutes of the 2026 AGM</h3></div>
+<p class="tags"><span class="type">Decide</span><span class="owner">Lead: <b dir="auto">Beatriz Almeida</b></span><span class="res">Resolution AGM27-01</span></p><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/alderbank/agm-2026-minutes" dir="auto">Minutes of the 2026 AGM</a> <span class="url">example.com/alderbank/agm-2026-minutes</span></li></ul><div class="out"><p class="decision" dir="auto"><b class="dl">Decision AGM27-01</b> The minutes of the 2026 AGM are approved.</p><p class="vote" dir="auto">Vote: Carried by show of hands</p></div></div>
+</li>
+<li class="item type-inform">
+<div class="when"><span class="t">10:10</span><span class="d">15 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>3</span><h3 class="it" dir="auto">Chair&#39;s report</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Joy Mbeki-Carr</b></span></p><div class="notes" dir="auto"><p dir="auto">A year of Saturday pantry sessions, the new chiller and our volunteers.</p></div><div class="out"><div class="outcome" dir="auto"><p dir="auto">The report was received with thanks.</p></div></div></div>
+</li>
+<li class="item type-decide has-res">
+<div class="when"><span class="t">10:25</span><span class="d">20 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>4</span><h3 class="it" dir="auto">Treasurer&#39;s report and accounts</h3></div>
+<p class="tags"><span class="type">Decide</span><span class="owner">Lead: <b dir="auto">Haruto Nakamura</b></span><span class="res">Resolution AGM27-02</span></p><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/alderbank/accounts-2026-27" dir="auto">Annual accounts</a> <span class="url">example.com/alderbank/accounts-2026-27</span></li></ul><div class="out"><div class="outcome" dir="auto"><p dir="auto">A member asked about the chiller grant. Haruto explained it is restricted funding.</p></div><p class="decision" dir="auto"><b class="dl">Decision AGM27-02</b> The accounts for the year to 31 March 2027 are approved.</p><p class="vote" dir="auto">Vote: Carried; one abstention</p></div></div>
+</li>
+<li class="item type-decide has-res">
+<div class="when"><span class="t">10:45</span><span class="d">20 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>5</span><h3 class="it" dir="auto">Elect trustees for 2027-28</h3></div>
+<p class="tags"><span class="type">Decide</span><span class="owner">Lead: <b dir="auto">Beatriz Almeida</b></span><span class="res">Resolution AGM27-03</span></p><div class="notes" dir="auto"><p dir="auto">Three seats. Three nominations were received.</p></div><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/alderbank/candidates" dir="auto">Candidate statements</a> <span class="url">example.com/alderbank/candidates</span></li></ul><div class="out"><p class="decision" dir="auto"><b class="dl">Decision AGM27-03</b> Clive Pemberton, Oluwaseun Adeyemi and Tamar Eliasson are elected as trustees.</p><p class="vote" dir="auto">Vote: Carried by ballot</p><ul class="inline-acts"><li><span class="al">Action 1</span> <span dir="auto">Tell the Charity Commission about the new trustees</span> <span class="ao" dir="auto">Beatriz Almeida, 12 Jul 2027</span></li></ul></div></div>
+</li>
+<li class="item type-inform">
+<div class="when"><span class="t">11:05</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>6</span><h3 class="it" dir="auto">Thank you to our volunteers</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Oluwaseun Adeyemi</b></span></p></div>
+</li>
+<li class="item type-discuss">
+<div class="when"><span class="t">11:15</span><span class="d">30 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>7</span><h3 class="it" dir="auto">Members&#39; questions</h3></div>
+<p class="tags"><span class="type">Discuss</span><span class="owner">Lead: <b dir="auto">Joy Mbeki-Carr</b></span></p><div class="notes" dir="auto"><p dir="auto">Send questions to the Secretary by 5 June, or ask on the day.</p></div><div class="out"><div class="outcome" dir="auto"><p dir="auto">Members asked for a second Saturday session in winter. The trustees will look at volunteer cover.</p></div><ul class="inline-acts"><li><span class="al">Action 2</span> <span dir="auto">Report on volunteer cover for a second winter session</span> <span class="ao" dir="auto">Oluwaseun Adeyemi, 11 Sept 2027</span></li></ul></div></div>
+</li>
+<li class="item type-inform">
+<div class="when"><span class="t">11:45</span><span class="d">5 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>8</span><h3 class="it" dir="auto">Close</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Joy Mbeki-Carr</b></span></p></div>
+</li>
+</ol></section>
+<section class="acts-s"><h2 class="sec">Action items</h2><table class="acts"><thead><tr><th class="c-no">#</th><th class="c-task">Action</th><th class="c-own">Owner</th><th class="c-due">Due</th></tr></thead><tbody><tr><td class="c-no">1</td><td class="c-task" dir="auto">Tell the Charity Commission about the new trustees <span class="ref">Item 5</span></td><td class="c-own" dir="auto">Beatriz Almeida</td><td class="c-due">12 Jul 2027</td></tr><tr><td class="c-no">2</td><td class="c-task" dir="auto">Report on volunteer cover for a second winter session <span class="ref">Item 7</span></td><td class="c-own" dir="auto">Oluwaseun Adeyemi</td><td class="c-due">11 Sept 2027</td></tr></tbody></table></section>
+<footer class="ft"><span><i>Minutes by</i> <b dir="auto">Beatriz Almeida</b></span><span><i>Meeting closed</i> <b>11:46</b></span><span><i>Next meeting</i> <b dir="auto">Trustees meet on Tuesday 6 July 2027, 19:00</b></span></footer>
+</div>
+</article>
+<script>(function(){function fit(){var root=document.documentElement,bad=0;var p=document.createElement('div');p.style.cssText='position:absolute;visibility:hidden;width:1px;height:100mm';document.body.appendChild(p);var mm=p.offsetHeight/100;document.body.removeChild(p);
+var cs=getComputedStyle(root);var ph=parseFloat(cs.getPropertyValue('--ph')),mt=parseFloat(cs.getPropertyValue('--mt')),mb=parseFloat(cs.getPropertyValue('--mb'));var pages=Number(root.getAttribute('data-pages'))||1;var room=(ph-mt-mb)*mm*pages*0.955;
+document.querySelectorAll('.doc').forEach(function(d){var inner=d.querySelector('.doc-in');var s=1;d.style.setProperty('--scale','1');var h=function(){return inner.getBoundingClientRect().height;};while(h()>room&&s>0.72){s=Math.round((s-0.02)*100)/100;d.style.setProperty('--scale',String(s));}d.setAttribute('data-scale',String(s));if(h()>room)bad++;});
+root.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

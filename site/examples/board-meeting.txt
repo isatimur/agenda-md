@@ -1,0 +1,52 @@
+AGENDA: Quarterly Board Meeting
+Harbourlight Housing Trust
+
+  When: Thursday, 18 March 2027, 14:00 to 16:00 GMT (Europe/London)
+  Where: Board room, 2 Quay Street
+  Join: https://meet.example.com/harbourlight-board
+  Purpose: Approve the budget, review the repairs backlog and appoint the
+  auditor.
+
+  Attendees: Helena Ashworth (Chair); Rafael Domingos (Chief executive);
+  Priya Raman (Treasurer); Tobias Lindqvist (Secretary); Amara Nwosu
+  (Trustee); Gideon Fairweather (Trustee); Sofia Marchetti (Trustee)
+
+14:00  1. Welcome, apologies and declarations
+          Inform · 5 min · Lead: Helena Ashworth
+
+14:05  2. Minutes of 10 December and matters arising
+          Decide · 10 min · Lead: Tobias Lindqvist · Resolution HHT-27-01
+          Pre-read: Minutes of 10 December -
+            https://example.com/harbourlight/minutes-2026-12-10
+
+14:15  3. Finance report for the fourth quarter
+          Discuss · 20 min · Lead: Priya Raman
+          Income and spend against budget, and the cash position at year
+          end.
+          Pre-read: Q4 management accounts -
+            https://example.com/harbourlight/q4-accounts
+
+14:35  4. Approve the 2027-28 budget
+          Decide · 30 min · Lead: Priya Raman · Resolution HHT-27-02
+          Rent income, the repairs reserve and the staffing plan.
+          Pre-read: Budget paper -
+            https://example.com/harbourlight/budget-2027-28
+
+15:05  5. Repairs backlog and the tenant survey
+          Discuss · 20 min · Lead: Rafael Domingos
+          Pre-read: Repairs backlog report -
+            https://example.com/harbourlight/repairs-backlog
+
+15:25  6. Risk register review
+          Inform · 15 min · Lead: Sofia Marchetti
+
+15:40  7. Appoint the external auditor
+          Decide · 10 min · Lead: Helena Ashworth · Resolution HHT-27-03
+          The audit committee recommends one firm after a tender.
+          Pre-read: Audit committee recommendation -
+            https://example.com/harbourlight/auditor-recommendation
+
+15:50  8. Any other business and close
+          Inform · 5 min · Lead: Helena Ashworth
+
+Planned: 14:00 to 15:55 · 115 min · 8 items

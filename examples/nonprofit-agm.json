@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/agenda-md/main/schema/agenda-md.schema.json",
+  "title": "Annual General Meeting",
+  "org": "Alderbank Community Pantry",
+  "date": "2027-06-12",
+  "start": "10:00",
+  "end": "12:00",
+  "timezone": "Europe/London",
+  "location": "Alderbank Church Hall, Mill Lane",
+  "link": "https://meet.example.com/alderbank-agm",
+  "purpose": "Report on the year, approve the accounts and elect trustees. Members vote. Tea is served at 09:30.",
+  "attendees": [
+    { "name": "Joy Mbeki-Carr", "role": "Chair" },
+    { "name": "Haruto Nakamura", "role": "Treasurer" },
+    { "name": "Beatriz Almeida", "role": "Secretary" },
+    { "name": "Oluwaseun Adeyemi", "role": "Volunteer lead" },
+    { "name": "Clive Pemberton", "role": "Trustee" }
+  ],
+  "resolutions": true,
+  "resolutionPrefix": "AGM27",
+  "theme": "committee",
+  "paper": "a4",
+  "items": [
+    {
+      "title": "Welcome and quorum",
+      "owner": "Joy Mbeki-Carr",
+      "type": "inform",
+      "duration": 5,
+      "outcome": "Twenty-six members were present or online. The meeting was quorate."
+    },
+    {
+      "title": "Minutes of the 2026 AGM",
+      "owner": "Beatriz Almeida",
+      "type": "decide",
+      "duration": 5,
+      "reads": [{ "title": "Minutes of the 2026 AGM", "url": "https://example.com/alderbank/agm-2026-minutes" }],
+      "decision": "The minutes of the 2026 AGM are approved.",
+      "vote": "Carried by show of hands"
+    },
+    {
+      "title": "Chair's report",
+      "owner": "Joy Mbeki-Carr",
+      "type": "inform",
+      "duration": 15,
+      "notes": "A year of Saturday pantry sessions, the new chiller and our volunteers.",
+      "outcome": "The report was received with thanks."
+    },
+    {
+      "title": "Treasurer's report and accounts",
+      "owner": "Haruto Nakamura",
+      "type": "decide",
+      "duration": 20,
+      "reads": [{ "title": "Annual accounts", "url": "https://example.com/alderbank/accounts-2026-27" }],
+      "outcome": "A member asked about the chiller grant. Haruto explained it is restricted funding.",
+      "decision": "The accounts for the year to 31 March 2027 are approved.",
+      "vote": "Carried; one abstention"
+    },
+    {
+      "title": "Elect trustees for 2027-28",
+      "owner": "Beatriz Almeida",
+      "type": "decide",
+      "duration": 20,
+      "notes": "Three seats. Three nominations were received.",
+      "reads": [{ "title": "Candidate statements", "url": "https://example.com/alderbank/candidates" }],
+      "decision": "Clive Pemberton, Oluwaseun Adeyemi and Tamar Eliasson are elected as trustees.",
+      "vote": "Carried by ballot",
+      "actions": [{ "task": "Tell the Charity Commission about the new trustees", "owner": "Beatriz Almeida", "due": "2027-07-12" }]
+    },
+    {
+      "title": "Thank you to our volunteers",
+      "owner": "Oluwaseun Adeyemi",
+      "type": "inform",
+      "duration": 10
+    },
+    {
+      "title": "Members' questions",
+      "owner": "Joy Mbeki-Carr",
+      "type": "discuss",
+      "duration": 30,
+      "notes": "Send questions to the Secretary by 5 June, or ask on the day.",
+      "outcome": "Members asked for a second Saturday session in winter. The trustees will look at volunteer cover.",
+      "actions": [{ "task": "Report on volunteer cover for a second winter session", "owner": "Oluwaseun Adeyemi", "due": "2027-09-11" }]
+    },
+    {
+      "title": "Close",
+      "owner": "Joy Mbeki-Carr",
+      "type": "inform",
+      "duration": 5
+    }
+  ],
+  "minutesBy": "Beatriz Almeida",
+  "closedAt": "11:46",
+  "nextMeeting": "Trustees meet on Tuesday 6 July 2027, 19:00"
+}

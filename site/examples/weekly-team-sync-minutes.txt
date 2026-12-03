@@ -1,0 +1,57 @@
+MINUTES: Weekly product sync
+Lumen Kettle
+
+  When: Tuesday, 9 February 2027, 9:30 AM to 10:00 AM EST (America/New_York)
+  Join: https://meet.example.com/lumen-sync
+  Purpose: Unblock the week and decide the release.
+
+  Present: Noor Haddad (Product); Ellis Park (Engineering lead); Dara Okafor
+  (Design); Mateo Silva (Support); Jun Watanabe (Engineering)
+
+9:30 AM  1. Wins this week
+            Inform · 3 min · Lead: Noor Haddad
+            The onboarding checklist shipped. Support saw fewer setup
+            questions.
+
+9:33 AM  2. Blockers
+            Discuss · 10 min · Lead: Ellis Park
+            Anything stuck for more than a day.
+            The sign-in bug needs a second pair of eyes. Jun will pair with
+            Ellis today.
+            Action 1: Pair on the sign-in bug and post the cause (Jun
+              Watanabe, Due 10 Feb 2027)
+
+9:43 AM  3. Release 0.9: go or no-go
+            Decide · 7 min · Lead: Ellis Park
+            Pre-read: Release checklist -
+              https://example.com/lumen/release-0-9-checklist
+            Decision: Go, once the sign-in fix is merged. Ship on Thursday.
+            Action 2: Tag and ship release 0.9 after the sign-in fix (Ellis
+              Park, Due 11 Feb 2027)
+
+9:50 AM  4. Pick the theme for Q2
+            Discuss · 8 min · Lead: Noor Haddad
+            Pre-read: Three roadmap options -
+              https://example.com/lumen/q2-options
+            Two options remain: faster setup, or shared kettles for teams.
+            Noor will bring numbers on Friday.
+            Action 3: Write a one-page comparison of the two Q2 options
+              (Noor Haddad, Due 12 Feb 2027)
+
+9:58 AM  5. Actions and owners
+            Inform · 2 min · Lead: Noor Haddad
+
+Planned: 9:30 AM to 10:00 AM · 30 min · 5 items
+
+ACTION ITEMS
+#    Action                              Owner             Due
+---------------------------------------------------------------------
+1    Pair on the sign-in bug and post    Jun Watanabe      10 Feb 2027
+     the cause
+2    Tag and ship release 0.9 after the  Ellis Park        11 Feb 2027
+     sign-in fix
+3    Write a one-page comparison of the  Noor Haddad       12 Feb 2027
+     two Q2 options
+
+  Minutes by: Noor Haddad
+  Meeting closed: 9:58 AM

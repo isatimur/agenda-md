@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda · Turn a short JSON file into a meeting agenda people follow, and minutes after.</title>
+<meta name="description" content="Turn a short JSON file into a meeting agenda people follow, and minutes after. An open-source agent skill and zero-dependency Node CLI. Prints on A4 or Letter, writes plain text, and makes the calendar file.">
+<link rel="canonical" href="https://isatimur.github.io/agenda-md/">
+<meta name="theme-color" content="#0d1218">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agenda">
+<meta property="og:description" content="Turn a short JSON file into a meeting agenda people follow, and minutes after.">
+<meta property="og:url" content="https://isatimur.github.io/agenda-md/">
+<meta property="og:image" content="https://isatimur.github.io/agenda-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Agenda: Turn a short JSON file into a meeting agenda people follow, and minutes after.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="dark">
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="agenda-md home">agenda-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/agenda-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" style="padding-bottom:clamp(56px,8vw,104px)">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow label">Agent skill · MIT licence</p>
+        <h1>Turn a short JSON file into a meeting <em>agenda</em> people follow, and minutes after.</h1>
+        <p class="lede">Tell your coding agent about the meeting. It writes one small file, checks the times, and gives you a page to print, a note to email and a calendar invite.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/agenda-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/agenda-md</code></p>
+        <ul class="board" aria-label="What you get">
+          <li><b>BEFORE</b><span>An agenda with start times, owners and pre-reads, plus a .ics invite.</span></li>
+          <li><b>DURING</b><span>A clean A4 or Letter page, and a warning if the plan overruns the slot.</span></li>
+          <li><b>AFTER</b><span>Minutes with decisions, numbered resolutions and an action table.</span></li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <a class="sheet sheet-back" href="examples/board-meeting-minutes.html"><img src="shots/minutes.jpg" width="1269" height="1797" alt="The board minutes: decisions with numbered resolutions, votes and an action-item table"></a>
+        <a class="sheet sheet-front" href="examples/board-meeting.html"><img src="shots/boardroom.jpg" width="1270" height="1797" alt="The board agenda in the boardroom theme: a centred masthead, start times down the left and resolutions in wine red"></a>
+      </div>
+    </div>
+  </section>
+</main>
+</div>
+
+<section id="how" class="light" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">How it works</p>
+      <h2 id="how-title">One file in. Three things out.</h2>
+    </div>
+    <blockquote class="ask">“Set up our board meeting for 18 March at 14:00 London time. Budget, repairs and the auditor. Two hours.”</blockquote>
+    <ol class="steps">
+      <li><span class="t">STEP 1</span><h3>Tell your agent</h3><p>Say who meets, when, and what you need to cover. The agent asks only for what is missing and never invents a date or a name.</p></li>
+      <li><span class="t">STEP 2</span><h3>It writes and checks the file</h3><p>Each item gets an owner, a type (decide, discuss or inform) and a length. The engine adds up the start times and warns if you run over.</p></li>
+      <li><span class="t">STEP 3</span><h3>Pick a theme and print</h3><p>See three themes side by side, choose one, and open the page. After the meeting, add the outcomes and make the minutes.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="white" aria-labelledby="out-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Outputs</p>
+      <h2 id="out-title">The same file, after the meeting.</h2>
+      <p>Add what was decided and who owns each action. Run it again in minutes mode.</p>
+    </div>
+    <div class="outputs">
+      <figure style="margin:0">
+        <a href="examples/board-meeting-minutes.html"><img class="shot" src="shots/minutes.jpg" width="1269" height="1797" alt="Page one of the board minutes: attendees, apologies, each item with its outcome, the decision and the vote"></a>
+        <figcaption class="shot-cap"><b>Minutes.</b> Decisions, votes and numbered resolutions. Open the full page.</figcaption>
+      </figure>
+      <div class="kinds">
+        <div><h3>Print, A4 or US Letter</h3><p>One page for an agenda. Text shrinks a little to fit, never past a readable size. Minutes run to as many pages as they need.</p></div>
+        <div><h3>Plain text for email</h3><p>The same agenda or minutes, wrapped at 76 columns, ready to paste. See <a href="examples/board-meeting.txt">an agenda</a> or <a href="examples/board-meeting-minutes.txt">the minutes</a>.</p></div>
+        <div>
+          <h3>A calendar file</h3>
+          <p>A small, correct <a href="examples/project-kickoff.ics">.ics file</a>: times in UTC, text escaped, long lines folded.</p>
+          <pre class="ics"><code><i>BEGIN</i>:VCALENDAR
+<i>BEGIN</i>:VEVENT
+DTSTART:20270407T090000Z
+DTEND:20270407T101500Z
+SUMMARY:Orchard Street shopfront refresh: kickoff
+LOCATION:Studio\, 14 Canal Row · https://meet.example.com/…
+<i>END</i>:VEVENT</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="themes" class="light" aria-labelledby="themes-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Themes</p>
+      <h2 id="themes-title">Five looks, five type systems.</h2>
+      <p>Every image is real output from the engine. Open one to see the page itself.</p>
+    </div>
+    <div class="themes">
+      <figure>
+        <a href="examples/board-meeting.html"><img src="shots/boardroom.jpg" width="1270" height="1797" alt="Boardroom theme: serif masthead with a double rule, numbered resolutions in wine red"></a>
+        <figcaption><b>boardroom</b>Formal. Double rules, Cormorant and a quiet serif.</figcaption>
+      </figure>
+      <figure>
+        <a href="examples/weekly-team-sync.html"><img src="shots/standup.jpg" width="1306" height="1690" alt="Standup theme: heavy grotesque title, mono times in black boxes, a lime highlight on the decision"></a>
+        <figcaption><b>standup</b>Fast. Mono times and a lime highlighter on decisions.</figcaption>
+      </figure>
+      <figure>
+        <a href="examples/nonprofit-agm.html"><img src="shots/committee.jpg" width="1270" height="1797" alt="Committee theme: a soft green header panel, rounded cards and teal number badges"></a>
+        <figcaption><b>committee</b>Warm. Soft serif, rounded cards, teal and marigold.</figcaption>
+      </figure>
+      <figure>
+        <a href="examples/pta-meeting.html"><img src="shots/pta.jpg" width="1306" height="1690" alt="School PTA theme: four bright stripes, round type and a colour for each kind of item"></a>
+        <figcaption><b>pta</b>Friendly. Round type and a colour for each kind of item.</figcaption>
+      </figure>
+      <figure>
+        <a href="examples/project-kickoff.html"><img src="shots/studio.jpg" width="1270" height="1797" alt="Design studio theme: a very large serif title, mono labels and hairlines"></a>
+        <figcaption><b>studio</b>Minimal. A large serif title, mono labels, one blue accent.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="install" class="dark" aria-labelledby="install-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Install</p>
+      <h2 id="install-title">Pick the way you work.</h2>
+    </div>
+    <div class="install">
+      <div>
+        <h3>Claude Code plugin</h3>
+        <pre><code>/plugin marketplace add isatimur/agenda-md
+/plugin install agenda-md@agenda-md</code></pre>
+      </div>
+      <div>
+        <h3>Any agent, via skills.sh</h3>
+        <pre><code>npx skills add isatimur/agenda-md</code></pre>
+      </div>
+      <div>
+        <h3>Command line</h3>
+        <pre><code>npx github:isatimur/agenda-md render meeting.json --out agenda.html</code></pre>
+      </div>
+    </div>
+    <p class="note">Node 20 or newer. Nothing else to install. PDF export uses Playwright when you already have it.</p>
+  </div>
+</section>
+
+<section id="examples" class="white" aria-labelledby="ex-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Examples</p>
+      <h2 id="ex-title">Five meetings, all invented.</h2>
+      <p>Each example has the agenda, the minutes, the email text and the calendar file.</p>
+    </div>
+    <ul class="ex-list">
+      <li>
+        <div><b>Quarterly board meeting</b><span class="org">Harbourlight Housing Trust</span></div>
+        <div class="meta">boardroom · A4 · numbered resolutions</div>
+        <div class="links"><a href="examples/board-meeting.html">Agenda</a><a href="examples/board-meeting-minutes.html">Minutes</a><a href="examples/board-meeting.txt">Text</a><a href="examples/board-meeting.ics">.ics</a></div>
+      </li>
+      <li>
+        <div><b>Weekly product sync</b><span class="org">Lumen Kettle</span></div>
+        <div class="meta">standup · Letter · 12-hour clock</div>
+        <div class="links"><a href="examples/weekly-team-sync.html">Agenda</a><a href="examples/weekly-team-sync-minutes.html">Minutes</a><a href="examples/weekly-team-sync.txt">Text</a><a href="examples/weekly-team-sync.ics">.ics</a></div>
+      </li>
+      <li>
+        <div><b>Annual general meeting</b><span class="org">Alderbank Community Pantry</span></div>
+        <div class="meta">committee · A4 · resolutions</div>
+        <div class="links"><a href="examples/nonprofit-agm.html">Agenda</a><a href="examples/nonprofit-agm-minutes.html">Minutes</a><a href="examples/nonprofit-agm.txt">Text</a><a href="examples/nonprofit-agm.ics">.ics</a></div>
+      </li>
+      <li>
+        <div><b>October PTA meeting</b><span class="org">Maple Lane Elementary PTA</span></div>
+        <div class="meta">pta · Letter · 12-hour clock</div>
+        <div class="links"><a href="examples/pta-meeting.html">Agenda</a><a href="examples/pta-meeting-minutes.html">Minutes</a><a href="examples/pta-meeting.txt">Text</a><a href="examples/pta-meeting.ics">.ics</a></div>
+      </li>
+      <li>
+        <div><b>Shopfront refresh kickoff</b><span class="org">Fenwick &amp; Reed Studio</span></div>
+        <div class="meta">studio · A4 · non-Latin names</div>
+        <div class="links"><a href="examples/project-kickoff.html">Agenda</a><a href="examples/project-kickoff-minutes.html">Minutes</a><a href="examples/project-kickoff.txt">Text</a><a href="examples/project-kickoff.ics">.ics</a></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <a class="wordmark" href="./">agenda-md</a>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/agenda-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

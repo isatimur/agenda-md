@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-md//Agenda//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab0bc87a3831f209711593c6@agenda-md
+DTSTAMP:20261203T120000Z
+DTSTART:20270209T143000Z
+DTEND:20270209T150000Z
+SUMMARY:Weekly product sync
+LOCATION:https://meet.example.com/lumen-sync
+DESCRIPTION:Unblock the week and decide the release.\n\n9:30 AM  Wins this 
+ week (Inform\, 3 min\, Noor Haddad)\n9:33 AM  Blockers (Discuss\, 10 min\,
+  Ellis Park)\n9:43 AM  Release 0.9: go or no-go (Decide\, 7 min\, Ellis Pa
+ rk)\n   Pre-read: Release checklist https://example.com/lumen/release-0-9-
+ checklist\n9:50 AM  Pick the theme for Q2 (Discuss\, 8 min\, Noor Haddad)\
+ n   Pre-read: Three roadmap options https://example.com/lumen/q2-options\n
+ 9:58 AM  Actions and owners (Inform\, 2 min\, Noor Haddad)
+URL:https://meet.example.com/lumen-sync
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

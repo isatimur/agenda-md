@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly product sync · Minutes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+<style>
+@page{size:215.9mm 279.4mm;margin:15mm 16mm 15mm 16mm}
+:root{--pw:215.9mm;--ph:279.4mm;--mt:15mm;--mr:16mm;--mb:15mm;--ml:16mm;--cw:183.9mm;--page-bg:#ffffff}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcdcd8;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.doc{position:relative;flex:none;width:var(--pw);min-height:var(--ph);padding:var(--mt) var(--mr) var(--mb) var(--ml);
+  font-size:10pt;line-height:1.45;overflow-wrap:anywhere;background:var(--paper,#fff);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.16)}
+.doc-in{display:block;zoom:var(--scale,1);width:calc(var(--cw) / var(--scale,1))}
+.doc ul,.doc ol{list-style:none}
+.doc a{color:inherit}
+.doc .z{display:none}
+.hd{break-inside:avoid}
+.meta>div{break-inside:avoid}
+.meta dd .block{display:block}
+.people,.grp ul{display:flex;flex-wrap:wrap}
+.items{counter-reset:none}
+.item{display:grid;grid-template-columns:var(--when-w,4.6em) minmax(0,1fr);column-gap:var(--gap,1.1em);break-inside:avoid}
+.item .line{display:flex;align-items:baseline;gap:.55em}
+.item .tags{display:flex;flex-wrap:wrap;align-items:center}
+.item .notes p+p,.item .notes p+ul,.item .notes ul+p{margin-top:.4em}
+.item .notes li{position:relative;padding-inline-start:1em}
+.item .notes li::before{content:"–";position:absolute;inset-inline-start:0}
+.reads li{break-inside:avoid}
+.reads .url{overflow-wrap:anywhere}
+.out p+p{margin-top:.35em}
+.acts{width:100%;border-collapse:collapse}
+.acts th{text-align:start}
+.acts tr{break-inside:avoid}
+.acts td,.acts th{vertical-align:top}
+.sec{break-after:avoid}
+.runtime{display:flex;flex-wrap:wrap}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html{background:var(--page-bg,#fff)}
+  html,body{width:auto;height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .doc{box-shadow:none;width:auto;min-height:0;padding:0;background:none}
+}
+
+.theme-standup{--paper:#ffffff;--when-w:6.2em;--gap:1.1em;color:#0d0d0d;font-family:"Space Grotesk","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Noto Sans SC",sans-serif;line-height:1.42}
+.theme-standup .hd{display:flex;flex-wrap:wrap;align-items:center;column-gap:3mm;padding-bottom:5mm;border-bottom:1mm solid #0d0d0d}
+.theme-standup .kind{order:1;background:#0d0d0d;color:#c9f23b;font:700 .74em/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;padding:1.4mm 2.6mm}
+.theme-standup .org{order:2;font:500 .78em/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#6a6a64}
+.theme-standup .ttl{order:3;flex:0 0 100%;font-weight:700;font-size:3em;line-height:.98;letter-spacing:-.035em;margin-top:5mm;text-wrap:balance}
+.theme-standup .purpose{order:4;flex:0 0 100%;margin-top:3mm;font-size:1.02em;color:#2c2c28;max-width:40em}
+.theme-standup .meta{order:5;flex:0 0 100%;display:flex;flex-wrap:wrap;gap:2.5mm 8mm;margin-top:5mm}
+.theme-standup .meta dt{font:500 .64em/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#6a6a64;margin-bottom:1mm}
+.theme-standup .meta dd{font-weight:600;font-size:.98em}
+.theme-standup .date{display:block}
+.theme-standup .time{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;font-size:.9em}
+.theme-standup .tz{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:400;font-size:.78em;color:#6a6a64}
+.theme-standup .people-s{margin-top:5mm}
+.theme-standup .gh{font:500 .64em/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#6a6a64;margin-bottom:1.6mm}
+.theme-standup .grp+.grp{margin-top:2.5mm}
+.theme-standup .people{gap:1.4mm}
+.theme-standup .people li{background:#efefea;border-radius:99mm;padding:.8mm 3mm;font-size:.84em}
+.theme-standup .pn{font-weight:600}
+.theme-standup .pr{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.82em;color:#6a6a64}
+.theme-standup .sec{margin-top:7mm;font:700 .74em/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase}
+.theme-standup .sec::before{content:"// ";color:#6a6a64}
+.theme-standup .item{padding:3mm 0;border-bottom:.25mm dashed #b9b9b2}
+.theme-standup .items{margin-top:2mm;border-top:.25mm solid #0d0d0d}
+.theme-standup .when .t{display:inline-block;background:#0d0d0d;color:#fff;font:700 .92em/1 "JetBrains Mono",ui-monospace,monospace;padding:1.1mm 1.9mm;font-variant-numeric:tabular-nums;white-space:nowrap}
+.theme-standup .when .d{display:block;margin-top:1.2mm;font:400 .74em/1 "JetBrains Mono",ui-monospace,monospace;color:#6a6a64}
+.theme-standup .line{align-items:baseline;gap:.6em}
+.theme-standup .no{font:500 .78em/1 "JetBrains Mono",ui-monospace,monospace;color:#6a6a64}
+.theme-standup .no::before{content:"#"}
+.theme-standup .it{font-size:1.3em;font-weight:700;letter-spacing:-.015em;line-height:1.1}
+.theme-standup .type-decide .it{background:linear-gradient(transparent 58%,#c9f23b 58%,#c9f23b 92%,transparent 92%)}
+.theme-standup .tags{gap:1mm 2.6mm;margin-top:1.4mm;font-size:.78em}
+.theme-standup .type{font:700 .84em/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:.9mm 2mm;border:.3mm solid #0d0d0d;border-radius:99mm}
+.theme-standup .type-decide .type{background:#c9f23b}
+.theme-standup .type-inform .type{background:#efefea;border-color:#efefea}
+.theme-standup .owner{color:#6a6a64}
+.theme-standup .owner b{color:#0d0d0d;font-weight:600}
+.theme-standup .res{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.9em;font-weight:500}
+.theme-standup .notes{margin-top:1.8mm;font-size:.9em;color:#2c2c28}
+.theme-standup .reads{margin-top:1.5mm;font-size:.8em}
+.theme-standup .rl{font:500 .84em "JetBrains Mono",ui-monospace,monospace;color:#6a6a64;text-transform:uppercase;letter-spacing:.06em}
+.theme-standup .reads a{font-weight:600;text-decoration-thickness:.3mm;text-underline-offset:.15em}
+.theme-standup .url{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.86em;color:#6a6a64}
+.theme-standup .out{margin-top:2.2mm;padding:2.2mm 3mm;background:#efefea;border-radius:1.5mm;font-size:.92em}
+.theme-standup .decision{font-weight:700}
+.theme-standup .dl{font:700 .76em "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;background:#c9f23b;padding:.4mm 1.4mm;margin-inline-end:1mm}
+.theme-standup .vote{font:400 .8em "JetBrains Mono",ui-monospace,monospace;color:#6a6a64}
+.theme-standup .inline-acts{margin-top:1.6mm;font-size:.92em}
+.theme-standup .al{font:700 .78em "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;margin-inline-end:1mm}
+.theme-standup .ao{font:400 .8em "JetBrains Mono",ui-monospace,monospace;color:#6a6a64}
+.theme-standup .runtime{gap:0 5mm;margin-top:4mm;padding-top:2.4mm;border-top:1mm solid #0d0d0d;font:500 .8em "JetBrains Mono",ui-monospace,monospace}
+.theme-standup .runtime.over{color:#c0201b}
+.theme-standup .acts{margin-top:3mm;font-size:.92em}
+.theme-standup .acts th{font:700 .66em "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;border-bottom:.8mm solid #0d0d0d;padding:0 2mm 1.6mm 0}
+.theme-standup .acts td{padding:2.2mm 2mm 2.2mm 0;border-bottom:.25mm dashed #b9b9b2}
+.theme-standup .c-no{width:8mm;font-family:"JetBrains Mono",ui-monospace,monospace;color:#6a6a64}
+.theme-standup .c-task{font-weight:600}
+.theme-standup .c-own{width:32mm}
+.theme-standup .c-due{width:26mm;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.86em}
+.theme-standup .ref{display:block;font:400 .78em "JetBrains Mono",ui-monospace,monospace;color:#6a6a64}
+.theme-standup .none{margin-top:2mm;color:#6a6a64}
+.theme-standup .ft{display:flex;flex-wrap:wrap;gap:1.5mm 8mm;margin-top:7mm;padding-top:3mm;border-top:1mm solid #0d0d0d;font-size:.86em}
+.theme-standup .ft i{font:500 .74em "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#6a6a64;font-style:normal;margin-inline-end:1.5mm}
+
+</style>
+</head>
+<body>
+<article class="doc theme-standup mode-minutes" lang="en" data-mode="minutes">
+<div class="doc-in">
+<header class="hd">
+<p class="org" dir="auto">Lumen Kettle</p><p class="kind">Minutes</p>
+<h1 class="ttl" dir="auto">Weekly product sync</h1>
+<p class="purpose" dir="auto">Unblock the week and decide the release.</p><dl class="meta"><div class="m-when"><dt>When</dt><dd><span class="date">Tuesday, 9 February 2027</span> <span class="time">9:30 AM to 10:00 AM</span> <span class="tz">EST · America/New_York</span></dd></div><div class="m-join"><dt>Join</dt><dd><a href="https://meet.example.com/lumen-sync">meet.example.com/lumen-sync</a></dd></div></dl>
+</header>
+<section class="people-s"><h2 class="sec">Attendees</h2><div class="grp grp-present"><h3 class="gh">Present</h3><ul class="people"><li><b class="pn" dir="auto">Noor Haddad</b> <span class="pr" dir="auto">Product</span></li><li><b class="pn" dir="auto">Ellis Park</b> <span class="pr" dir="auto">Engineering lead</span></li><li><b class="pn" dir="auto">Dara Okafor</b> <span class="pr" dir="auto">Design</span></li><li><b class="pn" dir="auto">Mateo Silva</b> <span class="pr" dir="auto">Support</span></li><li><b class="pn" dir="auto">Jun Watanabe</b> <span class="pr" dir="auto">Engineering</span></li></ul></div></section>
+<section class="items-s"><ol class="items">
+<li class="item type-inform">
+<div class="when"><span class="t">9:30 AM</span><span class="d">3 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>1</span><h3 class="it" dir="auto">Wins this week</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Noor Haddad</b></span></p><div class="out"><div class="outcome" dir="auto"><p dir="auto">The onboarding checklist shipped. Support saw fewer setup questions.</p></div></div></div>
+</li>
+<li class="item type-discuss">
+<div class="when"><span class="t">9:33 AM</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>2</span><h3 class="it" dir="auto">Blockers</h3></div>
+<p class="tags"><span class="type">Discuss</span><span class="owner">Lead: <b dir="auto">Ellis Park</b></span></p><div class="notes" dir="auto"><p dir="auto">Anything stuck for more than a day.</p></div><div class="out"><div class="outcome" dir="auto"><p dir="auto">The sign-in bug needs a second pair of eyes. Jun will pair with Ellis today.</p></div><ul class="inline-acts"><li><span class="al">Action 1</span> <span dir="auto">Pair on the sign-in bug and post the cause</span> <span class="ao" dir="auto">Jun Watanabe, 10 Feb 2027</span></li></ul></div></div>
+</li>
+<li class="item type-decide">
+<div class="when"><span class="t">9:43 AM</span><span class="d">7 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>3</span><h3 class="it" dir="auto">Release 0.9: go or no-go</h3></div>
+<p class="tags"><span class="type">Decide</span><span class="owner">Lead: <b dir="auto">Ellis Park</b></span></p><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/lumen/release-0-9-checklist" dir="auto">Release checklist</a> <span class="url">example.com/lumen/release-0-9-checklist</span></li></ul><div class="out"><p class="decision" dir="auto"><b class="dl">Decision</b> Go, once the sign-in fix is merged. Ship on Thursday.</p><ul class="inline-acts"><li><span class="al">Action 2</span> <span dir="auto">Tag and ship release 0.9 after the sign-in fix</span> <span class="ao" dir="auto">Ellis Park, 11 Feb 2027</span></li></ul></div></div>
+</li>
+<li class="item type-discuss">
+<div class="when"><span class="t">9:50 AM</span><span class="d">8 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>4</span><h3 class="it" dir="auto">Pick the theme for Q2</h3></div>
+<p class="tags"><span class="type">Discuss</span><span class="owner">Lead: <b dir="auto">Noor Haddad</b></span></p><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/lumen/q2-options" dir="auto">Three roadmap options</a> <span class="url">example.com/lumen/q2-options</span></li></ul><div class="out"><div class="outcome" dir="auto"><p dir="auto">Two options remain: faster setup, or shared kettles for teams. Noor will bring numbers on Friday.</p></div><ul class="inline-acts"><li><span class="al">Action 3</span> <span dir="auto">Write a one-page comparison of the two Q2 options</span> <span class="ao" dir="auto">Noor Haddad, 12 Feb 2027</span></li></ul></div></div>
+</li>
+<li class="item type-inform">
+<div class="when"><span class="t">9:58 AM</span><span class="d">2 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>5</span><h3 class="it" dir="auto">Actions and owners</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Noor Haddad</b></span></p></div>
+</li>
+</ol></section>
+<section class="acts-s"><h2 class="sec">Action items</h2><table class="acts"><thead><tr><th class="c-no">#</th><th class="c-task">Action</th><th class="c-own">Owner</th><th class="c-due">Due</th></tr></thead><tbody><tr><td class="c-no">1</td><td class="c-task" dir="auto">Pair on the sign-in bug and post the cause <span class="ref">Item 2</span></td><td class="c-own" dir="auto">Jun Watanabe</td><td class="c-due">10 Feb 2027</td></tr><tr><td class="c-no">2</td><td class="c-task" dir="auto">Tag and ship release 0.9 after the sign-in fix <span class="ref">Item 3</span></td><td class="c-own" dir="auto">Ellis Park</td><td class="c-due">11 Feb 2027</td></tr><tr><td class="c-no">3</td><td class="c-task" dir="auto">Write a one-page comparison of the two Q2 options <span class="ref">Item 4</span></td><td class="c-own" dir="auto">Noor Haddad</td><td class="c-due">12 Feb 2027</td></tr></tbody></table></section>
+<footer class="ft"><span><i>Minutes by</i> <b dir="auto">Noor Haddad</b></span><span><i>Meeting closed</i> <b>9:58 AM</b></span></footer>
+</div>
+</article>
+<script>(function(){function fit(){var root=document.documentElement,bad=0;var p=document.createElement('div');p.style.cssText='position:absolute;visibility:hidden;width:1px;height:100mm';document.body.appendChild(p);var mm=p.offsetHeight/100;document.body.removeChild(p);
+var cs=getComputedStyle(root);var ph=parseFloat(cs.getPropertyValue('--ph')),mt=parseFloat(cs.getPropertyValue('--mt')),mb=parseFloat(cs.getPropertyValue('--mb'));var pages=Number(root.getAttribute('data-pages'))||1;var room=(ph-mt-mb)*mm*pages*0.955;
+document.querySelectorAll('.doc').forEach(function(d){var inner=d.querySelector('.doc-in');var s=1;d.style.setProperty('--scale','1');var h=function(){return inner.getBoundingClientRect().height;};while(h()>room&&s>0.72){s=Math.round((s-0.02)*100)/100;d.style.setProperty('--scale',String(s));}d.setAttribute('data-scale',String(s));if(h()>room)bad++;});
+root.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

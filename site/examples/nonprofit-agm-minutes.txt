@@ -1,0 +1,79 @@
+MINUTES: Annual General Meeting
+Alderbank Community Pantry
+
+  When: Saturday, 12 June 2027, 10:00 to 12:00 BST (Europe/London)
+  Where: Alderbank Church Hall, Mill Lane
+  Join: https://meet.example.com/alderbank-agm
+  Purpose: Report on the year, approve the accounts and elect trustees.
+  Members vote. Tea is served at 09:30.
+
+  Present: Joy Mbeki-Carr (Chair); Haruto Nakamura (Treasurer); Beatriz
+  Almeida (Secretary); Oluwaseun Adeyemi (Volunteer lead); Clive Pemberton
+  (Trustee)
+
+10:00  1. Welcome and quorum
+          Inform · 5 min · Lead: Joy Mbeki-Carr
+          Twenty-six members were present or online. The meeting was
+          quorate.
+
+10:05  2. Minutes of the 2026 AGM
+          Decide · 5 min · Lead: Beatriz Almeida · Resolution AGM27-01
+          Pre-read: Minutes of the 2026 AGM -
+            https://example.com/alderbank/agm-2026-minutes
+          Decision AGM27-01: The minutes of the 2026 AGM are approved.
+          Vote: Carried by show of hands
+
+10:10  3. Chair's report
+          Inform · 15 min · Lead: Joy Mbeki-Carr
+          A year of Saturday pantry sessions, the new chiller and our
+          volunteers.
+          The report was received with thanks.
+
+10:25  4. Treasurer's report and accounts
+          Decide · 20 min · Lead: Haruto Nakamura · Resolution AGM27-02
+          Pre-read: Annual accounts -
+            https://example.com/alderbank/accounts-2026-27
+          A member asked about the chiller grant. Haruto explained it is
+          restricted funding.
+          Decision AGM27-02: The accounts for the year to 31 March 2027 are
+            approved.
+          Vote: Carried; one abstention
+
+10:45  5. Elect trustees for 2027-28
+          Decide · 20 min · Lead: Beatriz Almeida · Resolution AGM27-03
+          Three seats. Three nominations were received.
+          Pre-read: Candidate statements -
+            https://example.com/alderbank/candidates
+          Decision AGM27-03: Clive Pemberton, Oluwaseun Adeyemi and Tamar
+            Eliasson are elected as trustees.
+          Vote: Carried by ballot
+          Action 1: Tell the Charity Commission about the new trustees
+            (Beatriz Almeida, Due 12 Jul 2027)
+
+11:05  6. Thank you to our volunteers
+          Inform · 10 min · Lead: Oluwaseun Adeyemi
+
+11:15  7. Members' questions
+          Discuss · 30 min · Lead: Joy Mbeki-Carr
+          Send questions to the Secretary by 5 June, or ask on the day.
+          Members asked for a second Saturday session in winter. The
+          trustees will look at volunteer cover.
+          Action 2: Report on volunteer cover for a second winter session
+            (Oluwaseun Adeyemi, Due 11 Sept 2027)
+
+11:45  8. Close
+          Inform · 5 min · Lead: Joy Mbeki-Carr
+
+Planned: 10:00 to 11:50 · 110 min · 8 items
+
+ACTION ITEMS
+#    Action                              Owner             Due
+---------------------------------------------------------------------
+1    Tell the Charity Commission about   Beatriz Almeida   12 Jul 2027
+     the new trustees
+2    Report on volunteer cover for a     Oluwaseun Adeye…  11 Sept 2027
+     second winter session
+
+  Minutes by: Beatriz Almeida
+  Meeting closed: 11:46
+  Next meeting: Trustees meet on Tuesday 6 July 2027, 19:00

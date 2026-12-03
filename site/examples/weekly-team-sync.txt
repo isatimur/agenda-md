@@ -1,0 +1,31 @@
+AGENDA: Weekly product sync
+Lumen Kettle
+
+  When: Tuesday, 9 February 2027, 9:30 AM to 10:00 AM EST (America/New_York)
+  Join: https://meet.example.com/lumen-sync
+  Purpose: Unblock the week and decide the release.
+
+  Attendees: Noor Haddad (Product); Ellis Park (Engineering lead); Dara
+  Okafor (Design); Mateo Silva (Support); Jun Watanabe (Engineering)
+
+9:30 AM  1. Wins this week
+            Inform · 3 min · Lead: Noor Haddad
+
+9:33 AM  2. Blockers
+            Discuss · 10 min · Lead: Ellis Park
+            Anything stuck for more than a day.
+
+9:43 AM  3. Release 0.9: go or no-go
+            Decide · 7 min · Lead: Ellis Park
+            Pre-read: Release checklist -
+              https://example.com/lumen/release-0-9-checklist
+
+9:50 AM  4. Pick the theme for Q2
+            Discuss · 8 min · Lead: Noor Haddad
+            Pre-read: Three roadmap options -
+              https://example.com/lumen/q2-options
+
+9:58 AM  5. Actions and owners
+            Inform · 2 min · Lead: Noor Haddad
+
+Planned: 9:30 AM to 10:00 AM · 30 min · 5 items

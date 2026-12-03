@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-md//Agenda//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1767a6490922e801f4aea39f@agenda-md
+DTSTAMP:20261203T120000Z
+DTSTART:20271006T000000Z
+DTEND:20271006T011500Z
+SUMMARY:October PTA meeting
+LOCATION:School library · https://meet.example.com/maple-lane-pta
+DESCRIPTION:Plan the Fall Festival and vote on new shelves for the reading 
+ corner. Everyone is welcome. Children can play in the gym.\n\n7:00 PM  Wel
+ come and sign-in (Inform\, 5 min\, Dana Whitfield)\n7:05 PM  News from the
+  principal (Inform\, 10 min\, Ruth Teague)\n7:15 PM  Treasurer's report (I
+ nform\, 5 min\, Marcus Bell)\n   Pre-read: September statement https://exa
+ mple.com/maple-lane/september-statement\n7:20 PM  Fall Festival plan (Disc
+ uss\, 20 min\, Kenji Aoki)\n   Pre-read: Festival plan draft https://examp
+ le.com/maple-lane/fall-festival\n7:40 PM  Book fair volunteers (Discuss\, 
+ 10 min\, Tamsin Reilly)\n7:50 PM  Vote: shelves for the reading corner (De
+ cide\, 10 min\, Dana Whitfield)\n   Pre-read: Shelf quote https://example.
+ com/maple-lane/shelf-quote\n8:00 PM  Open floor and close (Discuss\, 10 mi
+ n\, Dana Whitfield)
+URL:https://meet.example.com/maple-lane-pta
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-md//Agenda//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3cf16b614dd9ca7e39704efe@agenda-md
+DTSTAMP:20261203T120000Z
+DTSTART:20270612T090000Z
+DTEND:20270612T110000Z
+SUMMARY:Annual General Meeting
+LOCATION:Alderbank Church Hall\, Mill Lane · https://meet.example.com/alde
+ rbank-agm
+DESCRIPTION:Report on the year\, approve the accounts and elect trustees. M
+ embers vote. Tea is served at 09:30.\n\n10:00  Welcome and quorum (Inform\
+ , 5 min\, Joy Mbeki-Carr)\n10:05  Minutes of the 2026 AGM (Decide\, 5 min\
+ , Beatriz Almeida)\n   Pre-read: Minutes of the 2026 AGM https://example.c
+ om/alderbank/agm-2026-minutes\n10:10  Chair's report (Inform\, 15 min\, Jo
+ y Mbeki-Carr)\n10:25  Treasurer's report and accounts (Decide\, 20 min\, H
+ aruto Nakamura)\n   Pre-read: Annual accounts https://example.com/alderban
+ k/accounts-2026-27\n10:45  Elect trustees for 2027-28 (Decide\, 20 min\, B
+ eatriz Almeida)\n   Pre-read: Candidate statements https://example.com/ald
+ erbank/candidates\n11:05  Thank you to our volunteers (Inform\, 10 min\, O
+ luwaseun Adeyemi)\n11:15  Members' questions (Discuss\, 30 min\, Joy Mbeki
+ -Carr)\n11:45  Close (Inform\, 5 min\, Joy Mbeki-Carr)
+URL:https://meet.example.com/alderbank-agm
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

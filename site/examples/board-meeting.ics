@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-md//Agenda//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e401d7917ec804dc69cea04@agenda-md
+DTSTAMP:20261203T120000Z
+DTSTART:20270318T140000Z
+DTEND:20270318T160000Z
+SUMMARY:Quarterly Board Meeting
+LOCATION:Board room\, 2 Quay Street · https://meet.example.com/harbourligh
+ t-board
+DESCRIPTION:Approve the budget\, review the repairs backlog and appoint the
+  auditor.\n\n14:00  Welcome\, apologies and declarations (Inform\, 5 min\,
+  Helena Ashworth)\n14:05  Minutes of 10 December and matters arising (Deci
+ de\, 10 min\, Tobias Lindqvist)\n   Pre-read: Minutes of 10 December https
+ ://example.com/harbourlight/minutes-2026-12-10\n14:15  Finance report for 
+ the fourth quarter (Discuss\, 20 min\, Priya Raman)\n   Pre-read: Q4 manag
+ ement accounts https://example.com/harbourlight/q4-accounts\n14:35  Approv
+ e the 2027-28 budget (Decide\, 30 min\, Priya Raman)\n   Pre-read: Budget 
+ paper https://example.com/harbourlight/budget-2027-28\n15:05  Repairs back
+ log and the tenant survey (Discuss\, 20 min\, Rafael Domingos)\n   Pre-rea
+ d: Repairs backlog report https://example.com/harbourlight/repairs-backlog
+ \n15:25  Risk register review (Inform\, 15 min\, Sofia Marchetti)\n15:40  
+ Appoint the external auditor (Decide\, 10 min\, Helena Ashworth)\n   Pre-r
+ ead: Audit committee recommendation https://example.com/harbourlight/audit
+ or-recommendation\n15:50  Any other business and close (Inform\, 5 min\, H
+ elena Ashworth)
+URL:https://meet.example.com/harbourlight-board
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

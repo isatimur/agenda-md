@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-md//Agenda//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a6616125e83c00d2bff083f0@agenda-md
+DTSTAMP:20261203T120000Z
+DTSTART:20270407T090000Z
+DTEND:20270407T101500Z
+SUMMARY:Orchard Street shopfront refresh: kickoff
+LOCATION:Studio\, 14 Canal Row · https://meet.example.com/orchard-street-k
+ ickoff
+DESCRIPTION:Agree what we build\, who decides\, and how we keep each other 
+ posted.\n\n11:00  Hello and goals (Inform\, 10 min\, Ingrid Solheim)\n11:1
+ 0  Scope: what is in\, what is out (Decide\, 20 min\, Ingrid Solheim)\n   
+ Pre-read: Scope brief https://example.com/fenwick-reed/orchard-scope\n11:3
+ 0  Timeline and milestones (Discuss\, 15 min\, Zoë Whitlock)\n   Pre-read
+ : Draft timeline https://example.com/fenwick-reed/orchard-timeline\n11:45 
+  Roles and who decides (Inform\, 10 min\, Zoë Whitlock)\n11:55  Risks: pe
+ rmits\, lead times\, weather (Discuss\, 10 min\, Søren Kjeldsen)\n12:05  
+ How we keep in touch (Decide\, 5 min\, Zoë Whitlock)\n12:10  Next steps (
+ Inform\, 5 min\, Ingrid Solheim)
+URL:https://meet.example.com/orchard-street-kickoff
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

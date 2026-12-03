@@ -1,0 +1,65 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/agenda-md/main/schema/agenda-md.schema.json",
+  "title": "Weekly product sync",
+  "org": "Lumen Kettle",
+  "date": "2027-02-09",
+  "start": "09:30",
+  "end": "10:00",
+  "timezone": "America/New_York",
+  "link": "https://meet.example.com/lumen-sync",
+  "purpose": "Unblock the week and decide the release.",
+  "attendees": [
+    { "name": "Noor Haddad", "role": "Product" },
+    { "name": "Ellis Park", "role": "Engineering lead" },
+    { "name": "Dara Okafor", "role": "Design" },
+    { "name": "Mateo Silva", "role": "Support" },
+    { "name": "Jun Watanabe", "role": "Engineering" }
+  ],
+  "clock": "12h",
+  "theme": "standup",
+  "paper": "letter",
+  "items": [
+    {
+      "title": "Wins this week",
+      "owner": "Noor Haddad",
+      "type": "inform",
+      "duration": 3,
+      "outcome": "The onboarding checklist shipped. Support saw fewer setup questions."
+    },
+    {
+      "title": "Blockers",
+      "owner": "Ellis Park",
+      "type": "discuss",
+      "duration": 10,
+      "notes": "Anything stuck for more than a day.",
+      "outcome": "The sign-in bug needs a second pair of eyes. Jun will pair with Ellis today.",
+      "actions": [{ "task": "Pair on the sign-in bug and post the cause", "owner": "Jun Watanabe", "due": "2027-02-10" }]
+    },
+    {
+      "title": "Release 0.9: go or no-go",
+      "owner": "Ellis Park",
+      "type": "decide",
+      "duration": 7,
+      "reads": [{ "title": "Release checklist", "url": "https://example.com/lumen/release-0-9-checklist" }],
+      "decision": "Go, once the sign-in fix is merged. Ship on Thursday.",
+      "actions": [{ "task": "Tag and ship release 0.9 after the sign-in fix", "owner": "Ellis Park", "due": "2027-02-11" }]
+    },
+    {
+      "title": "Pick the theme for Q2",
+      "owner": "Noor Haddad",
+      "type": "discuss",
+      "duration": 8,
+      "reads": [{ "title": "Three roadmap options", "url": "https://example.com/lumen/q2-options" }],
+      "outcome": "Two options remain: faster setup, or shared kettles for teams. Noor will bring numbers on Friday.",
+      "actions": [{ "task": "Write a one-page comparison of the two Q2 options", "owner": "Noor Haddad", "due": "2027-02-12" }]
+    },
+    {
+      "title": "Actions and owners",
+      "owner": "Noor Haddad",
+      "type": "inform",
+      "duration": 2
+    }
+  ],
+  "minutesBy": "Noor Haddad",
+  "closedAt": "09:58"
+}

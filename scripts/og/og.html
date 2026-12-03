@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agenda social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #0d1218; color: #eef1f3; font-family: "Bricolage Grotesque", system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 76px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+  .name { font: 500 24px/1 "IBM Plex Mono", ui-monospace, monospace; color: #ffb21e; display: flex; align-items: center; gap: 14px; letter-spacing: .02em; }
+  .name::before { content: ""; width: 16px; height: 16px; border-radius: 50%; background: #ffb21e; }
+  h1 { font-weight: 700; font-size: 104px; line-height: .95; letter-spacing: -.04em; }
+  p { font-size: 33px; line-height: 1.25; color: #aab4be; max-width: 590px; letter-spacing: -.01em; }
+  .tags { font: 500 19px/1 "IBM Plex Mono", ui-monospace, monospace; display: flex; gap: 14px; margin-top: 4px; color: #eef1f3; }
+  .tags span { border: 2px solid #3a4757; padding: 9px 13px; border-radius: 4px; }
+  .sheet { position: absolute; width: 330px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.4), 0 30px 70px rgba(0,0,0,.6); }
+  .back { right: 56px; top: 64px; transform: rotate(4deg); }
+  .front { right: 300px; top: 130px; transform: rotate(-3deg); }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #ffb21e; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">agenda-md</div>
+    <h1>Agenda</h1>
+    <p>Turn a short JSON file into a meeting agenda people follow, and minutes after.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="sheet back" src="../../site/shots/minutes.jpg" alt="">
+  <img class="sheet front" src="../../site/shots/boardroom.jpg" alt="">
+  <div class="bar"></div>
+</body>
+</html>

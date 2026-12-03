@@ -1,0 +1,40 @@
+AGENDA: Orchard Street shopfront refresh: kickoff
+Fenwick & Reed Studio
+
+  When: Wednesday, 7 April 2027, 11:00 to 12:15 CEST (Europe/Amsterdam)
+  Where: Studio, 14 Canal Row
+  Join: https://meet.example.com/orchard-street-kickoff
+  Purpose: Agree what we build, who decides, and how we keep each other
+  posted.
+
+  Attendees: Ingrid Solheim (Project lead); Mateus Oliveira (Client); María
+  José Ortega (Architect); Søren Kjeldsen (Contractor); 田中 美咲 (Signage); Zoë
+  Whitlock (Producer)
+
+11:00  1. Hello and goals
+          Inform · 10 min · Lead: Ingrid Solheim
+
+11:10  2. Scope: what is in, what is out
+          Decide · 20 min · Lead: Ingrid Solheim
+          Facade, awning, door and signage are in. The shop interior is out.
+          Pre-read: Scope brief -
+            https://example.com/fenwick-reed/orchard-scope
+
+11:30  3. Timeline and milestones
+          Discuss · 15 min · Lead: Zoë Whitlock
+          Pre-read: Draft timeline -
+            https://example.com/fenwick-reed/orchard-timeline
+
+11:45  4. Roles and who decides
+          Inform · 10 min · Lead: Zoë Whitlock
+
+11:55  5. Risks: permits, lead times, weather
+          Discuss · 10 min · Lead: Søren Kjeldsen
+
+12:05  6. How we keep in touch
+          Decide · 5 min · Lead: Zoë Whitlock
+
+12:10  7. Next steps
+          Inform · 5 min · Lead: Ingrid Solheim
+
+Planned: 11:00 to 12:15 · 75 min · 7 items

@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/agenda-md/main/schema/agenda-md.schema.json",
+  "title": "Meeting agenda",
+  "description": "One meeting: when and where, who comes, and the items. The same file renders as an agenda, as minutes, as plain text and as a calendar event.",
+  "type": "object",
+  "required": ["title", "date", "start", "timezone", "items"],
+  "additionalProperties": false,
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "A calendar date as YYYY-MM-DD." },
+    "time": { "type": "string", "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$", "description": "24-hour time as HH:MM." },
+    "url": { "type": "string", "pattern": "^https?://\\S+$", "maxLength": 300, "description": "A web address that starts with https:// or http://." },
+    "action": {
+      "type": "object",
+      "required": ["task", "owner"],
+      "additionalProperties": false,
+      "properties": {
+        "task": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "owner": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "due": { "$ref": "#/$defs/date" }
+      }
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The name of the meeting." },
+    "org": { "type": "string", "maxLength": 80, "description": "The organisation or team." },
+    "mode": { "enum": ["agenda", "minutes"], "default": "agenda", "description": "agenda before the meeting; minutes after it." },
+    "date": { "$ref": "#/$defs/date" },
+    "start": { "$ref": "#/$defs/time" },
+    "end": { "$ref": "#/$defs/time", "description": "The end of the slot. The engine warns when the items run past it." },
+    "timezone": { "type": "string", "minLength": 1, "description": "An IANA time zone such as Europe/London or America/New_York." },
+    "location": { "type": "string", "maxLength": 160 },
+    "link": { "$ref": "#/$defs/url", "description": "The video call link." },
+    "purpose": { "type": "string", "maxLength": 400, "description": "One or two sentences on why the group meets." },
+    "attendees": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "role": { "type": "string", "maxLength": 80 },
+          "status": { "enum": ["present", "apologies", "absent"], "default": "present", "description": "Used in minutes." }
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "required": ["title", "type", "duration"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "owner": { "type": "string", "maxLength": 80, "description": "Who leads the item." },
+          "type": { "enum": ["decide", "discuss", "inform"] },
+          "duration": { "type": "integer", "minimum": 1, "maximum": 480, "description": "Minutes." },
+          "notes": { "type": "string", "maxLength": 600 },
+          "reads": {
+            "type": "array",
+            "maxItems": 6,
+            "description": "Pre-reads.",
+            "items": {
+              "type": "object",
+              "required": ["title", "url"],
+              "additionalProperties": false,
+              "properties": {
+                "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+                "url": { "$ref": "#/$defs/url" }
+              }
+            }
+          },
+          "outcome": { "type": "string", "maxLength": 800, "description": "What was said. Used in minutes." },
+          "decision": { "type": "string", "maxLength": 400, "description": "What was decided. Used in minutes." },
+          "moved": { "type": "string", "maxLength": 80 },
+          "seconded": { "type": "string", "maxLength": 80 },
+          "vote": { "type": "string", "maxLength": 120 },
+          "actions": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/action" } }
+        }
+      }
+    },
+    "actions": { "type": "array", "maxItems": 40, "items": { "$ref": "#/$defs/action" }, "description": "Action items that belong to no single item." },
+    "resolutions": { "type": "boolean", "default": false, "description": "Number every decide item as a resolution." },
+    "resolutionPrefix": { "type": "string", "maxLength": 16, "description": "Defaults to the year, giving 2027-01." },
+    "clock": { "enum": ["24h", "12h"], "default": "24h" },
+    "minutesBy": { "type": "string", "maxLength": 80 },
+    "closedAt": { "$ref": "#/$defs/time" },
+    "nextMeeting": { "type": "string", "maxLength": 160 },
+    "theme": { "enum": ["boardroom", "standup", "committee", "pta", "studio"], "default": "boardroom" },
+    "paper": { "enum": ["a4", "letter"], "default": "a4" },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu set the page right to left."
+    },
+    "labels": {
+      "type": "object",
+      "description": "Replace the printed words (Agenda, Minutes, Decide, Due and so on) with your own language.",
+      "additionalProperties": { "type": "string", "maxLength": 60 }
+    }
+  }
+}

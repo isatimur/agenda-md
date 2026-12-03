@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orchard Street shopfront refresh: kickoff · Agenda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:15mm 16mm 15mm 16mm}
+:root{--pw:210mm;--ph:297mm;--mt:15mm;--mr:16mm;--mb:15mm;--ml:16mm;--cw:178.0mm;--page-bg:#ffffff}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcdcd8;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.doc{position:relative;flex:none;width:var(--pw);min-height:var(--ph);padding:var(--mt) var(--mr) var(--mb) var(--ml);
+  font-size:10pt;line-height:1.45;overflow-wrap:anywhere;background:var(--paper,#fff);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.16)}
+.doc-in{display:block;zoom:var(--scale,1);width:calc(var(--cw) / var(--scale,1))}
+.doc ul,.doc ol{list-style:none}
+.doc a{color:inherit}
+.doc .z{display:none}
+.hd{break-inside:avoid}
+.meta>div{break-inside:avoid}
+.meta dd .block{display:block}
+.people,.grp ul{display:flex;flex-wrap:wrap}
+.items{counter-reset:none}
+.item{display:grid;grid-template-columns:var(--when-w,4.6em) minmax(0,1fr);column-gap:var(--gap,1.1em);break-inside:avoid}
+.item .line{display:flex;align-items:baseline;gap:.55em}
+.item .tags{display:flex;flex-wrap:wrap;align-items:center}
+.item .notes p+p,.item .notes p+ul,.item .notes ul+p{margin-top:.4em}
+.item .notes li{position:relative;padding-inline-start:1em}
+.item .notes li::before{content:"–";position:absolute;inset-inline-start:0}
+.reads li{break-inside:avoid}
+.reads .url{overflow-wrap:anywhere}
+.out p+p{margin-top:.35em}
+.acts{width:100%;border-collapse:collapse}
+.acts th{text-align:start}
+.acts tr{break-inside:avoid}
+.acts td,.acts th{vertical-align:top}
+.sec{break-after:avoid}
+.runtime{display:flex;flex-wrap:wrap}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html{background:var(--page-bg,#fff)}
+  html,body{width:auto;height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .doc{box-shadow:none;width:auto;min-height:0;padding:0;background:none}
+}
+
+.theme-studio{--paper:#ffffff;--when-w:5.6em;--gap:1.2em;color:#111111;font-family:"DM Sans","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Noto Sans SC",sans-serif;line-height:1.5}
+.theme-studio .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 6mm;padding-bottom:0}
+.theme-studio .kind{order:1;font:500 .66em/1 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;padding-bottom:3mm}
+.theme-studio .kind::before{content:"";display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#2230ff;margin-inline-end:.9em;vertical-align:-.06em}
+.theme-studio .org{order:2;font:400 .66em/1 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:#74746f;text-align:end;padding-bottom:3mm}
+.theme-studio .ttl{order:3;flex:0 0 100%;border-top:.3mm solid #111111;padding-top:9mm;font-family:"Instrument Serif","Times New Roman",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;font-weight:400;font-size:3.9em;line-height:.94;letter-spacing:-.012em;text-wrap:balance}
+.theme-studio .purpose{order:4;flex:0 0 100%;margin-top:5mm;font-size:1.05em;color:#3b3b38;max-width:36em}
+.theme-studio .meta{order:5;flex:0 0 100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(40mm,1fr));gap:3mm 6mm;margin-top:9mm;padding:4mm 0;border-top:.3mm solid #111111;border-bottom:.3mm solid #111111}
+.theme-studio .meta dt{font:500 .6em/1 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:#74746f;margin-bottom:1.6mm}
+.theme-studio .meta dd{font-size:.95em;font-weight:500}
+.theme-studio .date{display:block}
+.theme-studio .time{font-family:"DM Mono",ui-monospace,Menlo,monospace;font-weight:400;font-size:.9em}
+.theme-studio .tz{display:block;font:400 .74em "DM Mono",ui-monospace,Menlo,monospace;color:#74746f}
+.theme-studio .people-s{margin-top:5mm}
+.theme-studio .gh{font:500 .6em/1 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:#74746f;margin-bottom:2mm}
+.theme-studio .grp+.grp{margin-top:3mm}
+.theme-studio .people{gap:.8mm 6mm;font-size:.86em}
+.theme-studio .pn{font-weight:500}
+.theme-studio .pr{color:#74746f}
+.theme-studio .sec{margin-top:8mm;font:500 .66em/1 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:#74746f}
+.theme-studio .items{margin-top:3mm;border-top:.3mm solid #111111}
+.theme-studio .item{padding:4mm 0 4.2mm;border-bottom:.2mm solid #cfcfca}
+.theme-studio .when .t{display:block;font:500 .92em/1.3 "DM Mono",ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+.theme-studio .when .d{display:block;font:400 .7em/1.4 "DM Mono",ui-monospace,Menlo,monospace;color:#74746f}
+.theme-studio .line{align-items:baseline;gap:.9em}
+.theme-studio .no{font:400 .7em/1 "DM Mono",ui-monospace,Menlo,monospace;color:#74746f;letter-spacing:.05em}
+.theme-studio .it{font-size:1.2em;font-weight:500;line-height:1.2;letter-spacing:-.01em}
+.theme-studio .tags{gap:.6mm 5mm;margin-top:1.4mm;font:400 .68em/1.4 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:#74746f}
+.theme-studio .type::before{content:"("}
+.theme-studio .type::after{content:")"}
+.theme-studio .type-decide .type{color:#2230ff;font-weight:500}
+.theme-studio .owner b{font-weight:500;color:#111111}
+.theme-studio .res{color:#2230ff}
+.theme-studio .notes{margin-top:2mm;font-size:.9em;color:#3b3b38;max-width:42em}
+.theme-studio .reads{margin-top:2mm;font-size:.8em}
+.theme-studio .rl{font:400 .86em "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:#74746f}
+.theme-studio .reads a{color:#2230ff;text-underline-offset:.2em}
+.theme-studio .url{font-family:"DM Mono",ui-monospace,Menlo,monospace;font-size:.86em;color:#74746f}
+.theme-studio .out{margin-top:2.4mm;padding-inline-start:4mm;border-inline-start:.5mm solid #2230ff;font-size:.92em}
+.theme-studio .decision{font-weight:500}
+.theme-studio .dl{font:500 .72em "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#2230ff;margin-inline-end:1.4mm}
+.theme-studio .vote{font:400 .74em "DM Mono",ui-monospace,Menlo,monospace;color:#74746f;letter-spacing:.04em}
+.theme-studio .inline-acts{margin-top:1.8mm;font-size:.9em}
+.theme-studio .al{font:500 .74em "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#2230ff;margin-inline-end:1.4mm}
+.theme-studio .ao{font:400 .78em "DM Mono",ui-monospace,Menlo,monospace;color:#74746f}
+.theme-studio .runtime{gap:0 7mm;margin-top:4mm;font:400 .7em "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#74746f}
+.theme-studio .runtime.over{color:#2230ff}
+.theme-studio .acts{margin-top:3mm;font-size:.92em;border-top:.3mm solid #111111}
+.theme-studio .acts th{font:500 .62em "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#74746f;padding:2.4mm 2mm 2mm 0;border-bottom:.2mm solid #cfcfca}
+.theme-studio .acts td{padding:2.6mm 2mm 2.6mm 0;border-bottom:.2mm solid #cfcfca}
+.theme-studio .c-no{width:8mm;font-family:"DM Mono",ui-monospace,Menlo,monospace;font-size:.8em;color:#74746f}
+.theme-studio .c-own{width:34mm}
+.theme-studio .c-due{width:28mm;font-family:"DM Mono",ui-monospace,Menlo,monospace;font-size:.82em}
+.theme-studio .ref{display:block;font:400 .76em "DM Mono",ui-monospace,Menlo,monospace;color:#74746f}
+.theme-studio .none{margin-top:2mm;color:#74746f}
+.theme-studio .ft{display:flex;flex-wrap:wrap;gap:1.5mm 8mm;margin-top:7mm;padding-top:3.4mm;border-top:.3mm solid #111111;font-size:.86em}
+.theme-studio .ft i{font:500 .72em "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#74746f;font-style:normal;margin-inline-end:1.8mm}
+
+</style>
+</head>
+<body>
+<article class="doc theme-studio mode-agenda" lang="en" data-mode="agenda">
+<div class="doc-in">
+<header class="hd">
+<p class="org" dir="auto">Fenwick &amp; Reed Studio</p><p class="kind">Agenda</p>
+<h1 class="ttl" dir="auto">Orchard Street shopfront refresh: kickoff</h1>
+<p class="purpose" dir="auto">Agree what we build, who decides, and how we keep each other posted.</p><dl class="meta"><div class="m-when"><dt>When</dt><dd><span class="date">Wednesday, 7 April 2027</span> <span class="time">11:00 to 12:15</span> <span class="tz">CEST · Europe/Amsterdam</span></dd></div><div class="m-where"><dt>Where</dt><dd dir="auto">Studio, 14 Canal Row</dd></div><div class="m-join"><dt>Join</dt><dd><a href="https://meet.example.com/orchard-street-kickoff">meet.example.com/orchard-street-kickoff</a></dd></div></dl>
+</header>
+<section class="people-s"><div class="grp grp-present"><h3 class="gh">Attendees</h3><ul class="people"><li><b class="pn" dir="auto">Ingrid Solheim</b> <span class="pr" dir="auto">Project lead</span></li><li><b class="pn" dir="auto">Mateus Oliveira</b> <span class="pr" dir="auto">Client</span></li><li><b class="pn" dir="auto">María José Ortega</b> <span class="pr" dir="auto">Architect</span></li><li><b class="pn" dir="auto">Søren Kjeldsen</b> <span class="pr" dir="auto">Contractor</span></li><li><b class="pn" dir="auto">田中 美咲</b> <span class="pr" dir="auto">Signage</span></li><li><b class="pn" dir="auto">Zoë Whitlock</b> <span class="pr" dir="auto">Producer</span></li></ul></div></section>
+<section class="items-s"><h2 class="sec">Agenda</h2><ol class="items">
+<li class="item type-inform">
+<div class="when"><span class="t">11:00</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>1</span><h3 class="it" dir="auto">Hello and goals</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Ingrid Solheim</b></span></p></div>
+</li>
+<li class="item type-decide">
+<div class="when"><span class="t">11:10</span><span class="d">20 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>2</span><h3 class="it" dir="auto">Scope: what is in, what is out</h3></div>
+<p class="tags"><span class="type">Decide</span><span class="owner">Lead: <b dir="auto">Ingrid Solheim</b></span></p><div class="notes" dir="auto"><p dir="auto">Facade, awning, door and signage are in. The shop interior is out.</p></div><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/fenwick-reed/orchard-scope" dir="auto">Scope brief</a> <span class="url">example.com/fenwick-reed/orchard-scope</span></li></ul></div>
+</li>
+<li class="item type-discuss">
+<div class="when"><span class="t">11:30</span><span class="d">15 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>3</span><h3 class="it" dir="auto">Timeline and milestones</h3></div>
+<p class="tags"><span class="type">Discuss</span><span class="owner">Lead: <b dir="auto">Zoë Whitlock</b></span></p><ul class="reads"><li><span class="rl">Pre-read</span> <a href="https://example.com/fenwick-reed/orchard-timeline" dir="auto">Draft timeline</a> <span class="url">example.com/fenwick-reed/orchard-timeline</span></li></ul></div>
+</li>
+<li class="item type-inform">
+<div class="when"><span class="t">11:45</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>4</span><h3 class="it" dir="auto">Roles and who decides</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Zoë Whitlock</b></span></p></div>
+</li>
+<li class="item type-discuss">
+<div class="when"><span class="t">11:55</span><span class="d">10 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>5</span><h3 class="it" dir="auto">Risks: permits, lead times, weather</h3></div>
+<p class="tags"><span class="type">Discuss</span><span class="owner">Lead: <b dir="auto">Søren Kjeldsen</b></span></p></div>
+</li>
+<li class="item type-decide">
+<div class="when"><span class="t">12:05</span><span class="d">5 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>6</span><h3 class="it" dir="auto">How we keep in touch</h3></div>
+<p class="tags"><span class="type">Decide</span><span class="owner">Lead: <b dir="auto">Zoë Whitlock</b></span></p></div>
+</li>
+<li class="item type-inform">
+<div class="when"><span class="t">12:10</span><span class="d">5 min</span></div>
+<div class="main"><div class="line"><span class="no"><span class="z">0</span>7</span><h3 class="it" dir="auto">Next steps</h3></div>
+<p class="tags"><span class="type">Inform</span><span class="owner">Lead: <b dir="auto">Ingrid Solheim</b></span></p></div>
+</li>
+</ol><p class="runtime"><span>Planned</span> <span class="rt-n">7 items</span> <span class="rt-m">75 min</span> <span class="rt-t">11:00 to 12:15</span></p></section>
+
+
+</div>
+</article>
+<script>(function(){function fit(){var root=document.documentElement,bad=0;var p=document.createElement('div');p.style.cssText='position:absolute;visibility:hidden;width:1px;height:100mm';document.body.appendChild(p);var mm=p.offsetHeight/100;document.body.removeChild(p);
+var cs=getComputedStyle(root);var ph=parseFloat(cs.getPropertyValue('--ph')),mt=parseFloat(cs.getPropertyValue('--mt')),mb=parseFloat(cs.getPropertyValue('--mb'));var pages=Number(root.getAttribute('data-pages'))||1;var room=(ph-mt-mb)*mm*pages*0.955;
+document.querySelectorAll('.doc').forEach(function(d){var inner=d.querySelector('.doc-in');var s=1;d.style.setProperty('--scale','1');var h=function(){return inner.getBoundingClientRect().height;};while(h()>room&&s>0.72){s=Math.round((s-0.02)*100)/100;d.style.setProperty('--scale',String(s));}d.setAttribute('data-scale',String(s));if(h()>room)bad++;});
+root.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>
